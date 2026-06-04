@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O nas — MBS Timber Handels GmbH · Več kot le žaga</title>
+  <meta name="description" content="O podjetju MBS Timber Handels GmbH v Guttaringu na Koroškem: žaga in trgovina z lesom z več kot 35 leti izkušenj, visoko avtomatiziranim strojnim parkom in regionalnim iglavcem — smreka, jelka, macesen za lesogradnjo, tesarstvo in gradnjo montažnih hiš.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/img-map.js"></script>
+  <script defer src="../assets/products.sl.js"></script>
+  <script defer src="../assets/app.js"></script>
+  <script defer src="../assets/scroll.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER (identisch alle Seiten) ===================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="MBS Timber Handels GmbH — Domov">
+        <span class="brand__mark">MBS Timber</span>
+        <span class="brand__sub">Handels GmbH · Guttaring · Koroška</span>
+      </a>
+      <nav class="register-nav" aria-label="Ponudba">
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="ueber-uns.html">O nas</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+43426251255" aria-label="Pokličite: +43 4262 51 255">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          +43 4262 51 255
+        </a>
+        <div class="lang-switch" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+        <a class="cart-btn" href="warenkorb.html" aria-label="Naročilo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h2l1.5 10.5a1.5 1.5 0 0 0 1.5 1.3h7.5a1.5 1.5 0 0 0 1.5-1.2L20 8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+          <span class="cart-btn__label">Naročilo</span>
+          <span class="cart-count" id="cart-count" data-empty="true" aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Odpri meni" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigacija">
+    <div class="mobile-menu__head">
+      <span class="brand__mark serif">MBS Timber</span>
+      <button class="nav-toggle" data-close-menu aria-label="Zapri meni">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <ol>
+      <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+      <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+      <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+      <li><a href="sortiment.html?kat=04">Letve</a></li>
+      <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+    </ol>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--mobile" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+
+      <a href="ueber-uns.html">O nas</a> · <a href="qualitaet.html">Kakovost</a> · <a href="kontakt.html">Kontakt</a><br>
+      <a href="tel:+43426251255">+43 4262 51 255</a> · <a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== PAGE-HERO ===================== -->
+    <section class="page-hero">
+      <div class="page-hero__media" data-par="0.14">
+        <img src="../assets/img/sawmill.jpg" alt="Visoko avtomatiziran strojni park v žagi MBS Timber v Guttaringu" fetchpriority="high" decoding="async">
+      </div>
+      <div class="page-hero__scrim"></div>
+      <div class="page-hero__inner">
+        <p class="breadcrumb" data-reveal="fade" data-reveal-once><a href="index.html">Domov</a> · O nas</p>
+        <p class="eyebrow mt-2" data-reveal="fade" data-reveal-once>MBS Timber Handels GmbH · Guttaring</p>
+        <h1 class="display page-hero__title" data-reveal="up" data-reveal-once>O nas.</h1>
+      </div>
+    </section>
+
+    <!-- ===================== MANIFEST / INTRO ===================== -->
+    <section class="section">
+      <div class="container manifest">
+        <div data-reveal="up">
+          <p class="eyebrow mb-3">Kdo smo</p>
+          <p class="manifest__lead">Smo <em>več kot le žaga</em>. Iz regionalnega iglavca pri nas nastane natančna konstrukcija — od hloda do dimenzijsko stabilnega izdelka, vse pod eno streho v Guttaringu.</p>
+        </div>
+        <div class="manifest__cols" data-reveal="up">
+          <div data-stagger>
+            <h4>Poreklo iz regije</h4>
+            <p>Smreka, jelka in macesen iz koroških gozdov. Kratke poti, znano poreklo in lesni krog od debla do embalažnega lesa.</p>
+          </div>
+          <div data-stagger>
+            <h4>Tehnika z izkušnjami</h4>
+            <p>Več kot 35 let prakse se srečuje z visoko avtomatiziranim strojnim parkom — za ponovljive prereze in čiste rezne slike, šarža za šaržo.</p>
+          </div>
+          <div data-stagger>
+            <h4>Zanesljivost kot beseda</h4>
+            <p>En sogovornik za lesogradnjo, tesarstvo in proizvajalce montažnih hiš — od svetovanja prek izdelave po meri do pravočasne dostave.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ZEITLEISTE / FIRMENGESCHICHTE ===================== -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="marker mb-2" data-reveal="fade"><span>Naša zgodba · od žage do lesne manufakture</span></div>
+        <h2 class="h2 measure mb-3" data-reveal="up">Rasli z lesom — korak za korakom.</h2>
+        <div class="timeline">
+          <div class="tl-item" data-reveal="up">
+            <span class="year">1989 — Ustanovitev</span>
+            <h3>Žaga v Guttaringu</h3>
+            <p>Z regionalno žago v srcu Koroške se začne zgodba: hlodovina iz okolice, žagano predelana za gradnjo in embalažo. Temelj za vse, kar sledi.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">2003 — Posodobitev</span>
+            <h3>Visoko avtomatiziran strojni park</h3>
+            <p>Naložba v sodobno žagalno in sortirno tehniko naredi ponovljive prereze in čiste rezne slike za standard — natančno, hitro in enako šarža za šaržo.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">2011 — Sušenje</span>
+            <h3>Tehnična sušilna naprava</h3>
+            <p>S sušilnimi komorami les pripeljemo na določeno vlažnost lesa. Tako ostane dimenzijsko stabilen in v vgrajenem stanju bistveno manj poka — kakovost, ki jo je mogoče vgraditi.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">2018 — Oplemenitenje</span>
+            <h3>Linija za lepljen &amp; skobljan les</h3>
+            <p>Lastno lepljenje in skobljanje razširi ponudbo s KVH, BSH in profilnim lesom. Od žaganega tramu do lepljenega nosilca vse nastane v lastni hiši.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">Danes — Več kot le žaga</span>
+            <h3>Žaga, trgovina z lesom &amp; manufaktura</h3>
+            <p>Okoli 45.000 m³ razreza na leto, tri vrste lesa, dostavni radij 250 km — in ekipa, ki vsako naročilo osebno spremlja. Od gozda pred vrati do gradbišča.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KENNZAHLEN-BAND ===================== -->
+    <section class="band" aria-label="Ključni podatki">
+      <div class="band__media" data-par="0.12"><img src="../assets/img/lumberyard.jpg" alt="Skladišče lesa in območje žage MBS Timber" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="eyebrow center mb-3" style="justify-content:center" data-reveal="fade">Obrat v številkah</p>
+        <div class="kennzahlen mt-3" data-reveal="up">
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="35">0</span><span class="unit">let +</span></div>
+            <div class="kennzahl__label">Izkušnje z lesom</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="45000">0</span><span class="unit">m³ / leto</span></div>
+            <div class="kennzahl__label">Zmogljivost razreza</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="3">0</span><span class="unit">vrste lesa</span></div>
+            <div class="kennzahl__label">Smreka · Jelka · Macesen</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="250">0</span><span class="unit">km</span></div>
+            <div class="kennzahl__label">Regionalni dostavni radij</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL A · MASCHINENPARK ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div data-reveal="left">
+          <p class="eyebrow mb-3">Visoko avtomatiziran strojni park</p>
+          <h2 class="h2 mb-3">Tehnika, ki naredi vsak rez ponovljiv.</h2>
+          <p class="lead ink-soft">Naš strojni park združuje zmogljive žagalne linije s samodejnim sortiranjem. Rezultat so ponovljivi prerezi, čiste rezne slike in enakomerna kakovost — od prve do zadnje šarže.</p>
+          <p class="mt-3 ink-soft">Tam, kjer drugi morajo še enkrat meriti, mi dimenzijsko stabilnost dobavljamo kot standard. Visoka zmogljivost pretoka za naše stranke pomeni predvsem eno: zanesljive dobavne roke brez kompromisov pri natančnosti.</p>
+          <p class="mt-3" data-reveal="up"><a class="link-arrow" href="qualitaet.html">Več o kakovosti &amp; postopkih <span class="arrow">→</span></a></p>
+        </div>
+        <div class="split--media" data-reveal="right">
+          <img src="../assets/img/sawmill-2.jpg" alt="Žagalna linija v visoko avtomatiziranem strojnem parku MBS Timber" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HERKUNFT-BAND ===================== -->
+    <section class="band band--tall" aria-label="Poreklo">
+      <div class="band__media" data-par="0.16"><img src="../assets/img/forest.jpg" alt="Smrekov in macesnov gozd na Koroškem" loading="lazy" decoding="async"></div>
+      <div class="band__scrim"></div>
+      <div class="band__content">
+        <p class="eyebrow mb-3" data-reveal="fade">Regija Koroška · Poreklo</p>
+        <h2 class="band__statement" data-reveal="up">Vsaka deska se začne v gozdu pred našimi vrati.</h2>
+        <p class="lead measure mt-3" data-reveal="up">Smreko, jelko in macesen pridobivamo iz regije. Znotraj radija okoli 250 km poznamo poreklo vsakega debla — kratke poti, zraslo zaupanje in krog, v katerem človek in narava ostajata v ravnovesju.</p>
+        <p class="mt-3" data-reveal="up"><a class="link-arrow" href="qualitaet.html">Kakovost &amp; trajnost <span class="arrow">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL B · REGION / HERKUNFT ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div class="split--media" data-reveal="left">
+          <img src="../assets/img/forest-2.jpg" alt="Iglasti gozd na Koroškem kot poreklo lesa MBS Timber" loading="lazy" decoding="async">
+        </div>
+        <div data-reveal="right">
+          <p class="eyebrow mb-3">Zakoreninjeni na Koroškem</p>
+          <h2 class="h2 mb-3">Regionalni les, ki ga poznamo.</h2>
+          <p class="lead ink-soft">Guttaring leži sredi pokrajine, ki že generacije živi od gozda. Ta bližina ni naključje, temveč načelo: vemo, od kod prihaja naš les, in sodelujemo z gozdarskimi partnerji, ki jim je trajnostno gospodarjenje prav tako pomembno kot nam.</p>
+          <p class="mt-3 ink-soft">Kratke transportne poti varujejo okolje in zagotavljajo sveže, dobro zraslo blago. Tako iz regionalnega iglavca nastane konstrukcijski les, na katerega se lahko zanesejo lesogradnja, tesarstvo in gradnja montažnih hiš.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT ===================== -->
+    <section class="band" aria-label="Človek in narava">
+      <div class="band__media" data-par="0.18"><img src="../assets/img/grain.jpg" alt="Tekstura lesa v podrobnosti" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="statement" data-reveal="mask">„Človek in narava — <em>oboje obdelujemo</em> z enakim spoštovanjem."</p>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL C · VERLÄSSLICHKEIT / TEAM ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div data-reveal="left">
+          <p class="eyebrow mb-3">Zanesljivost &amp; svetovanje</p>
+          <h2 class="h2 mb-3">Za vsakim naročilom stojijo ljudje.</h2>
+          <p class="lead ink-soft">Les je naša obrt — ravnanje z našimi strankami prav tako. Pri MBS Timber vas spremlja stalni sogovornik od prvega povpraševanja do dostave. Brez čakalnih vrst, brez anonimnih številk, temveč svetovanje ljudi, ki material razumejo.</p>
+          <p class="mt-3 ink-soft">Naj gre za standardni prerez s skladišča ali posebno izdelavo po meri: razmišljamo z vami, najdemo rešitve in dobavljamo pravočasno. To je zanesljivost, ki nam je prinesla dolgoletna partnerstva.</p>
+          <p class="mt-3" data-reveal="up"><a class="link-arrow" href="kontakt.html">Pogovorite se z nami <span class="arrow">→</span></a></p>
+        </div>
+        <div class="split--media" data-reveal="right">
+          <img src="../assets/img/workshop.jpg" alt="Ekipa MBS Timber pri delu z lesom v delavnici" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta section">
+      <div class="cta__media" data-par="0.1"><img src="../assets/img/house.jpg" alt="Lesogradnja s konstrukcijskim lesom MBS Timber" loading="lazy" decoding="async"></div>
+      <div class="cta__scrim"></div>
+      <div class="container">
+        <div class="cta__inner">
+          <div data-reveal="up">
+            <p class="eyebrow mb-3">Spoznajte nas</p>
+            <h2 class="h1">Žaga, ki razmišlja z vami — pogovorimo se o vašem projektu.</h2>
+            <p class="lead measure mt-3 ink-soft">Naj gre za blago na zalogi iz ponudbe ali izdelavo po meri: osebno vam svetujemo in dobavljamo pravočasno. Dosegljivi pon–pet 07:00–15:00.</p>
+          </div>
+          <div class="btn-row" data-reveal="up" style="justify-content:flex-end">
+            <a class="btn btn-primary" href="sortiment.html">K ponudbi</a>
+            <a class="btn btn-ghost" href="kontakt.html">Kontakt</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER (identisch alle Seiten) ===================== -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="footer-col footer-brand">
+        <span class="brand__mark serif">MBS Timber</span>
+        <p class="tagline">Več kot le žaga.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ponudba</h4>
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <dl class="footer-contact">
+          <dd>MBS Timber Handels GmbH</dd>
+          <dt>Naslov</dt><dd>Hollersberg 28<br>9334 Guttaring · Koroška</dd>
+          <dt>Telefon</dt><dd><a href="tel:+43426251255">+43 4262 51 255</a></dd>
+          <dt>E-pošta</dt><dd><a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a></dd>
+          <dt>Delovni čas</dt><dd>pon–pet 07:00–15:00</dd>
+        </dl>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>Obrat</h4>
+        <p class="ink-soft">Žaga in trgovina z lesom v srcu Koroške. Žagan les, lepljen les in skobljan les za lesogradnjo, tesarstvo in gradnjo montažnih hiš — natančno žagano, pravočasno dobavljeno.</p>
+        <p class="mt-2"><a class="link-arrow" href="ueber-uns.html">O nas <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <span>© 2026 MBS Timber Handels GmbH · Več kot le žaga</span>
+      <span><a href="impressum.html">Impresum</a><a href="datenschutz.html">Politika zasebnosti</a><a href="agb.html">Splošni pogoji</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

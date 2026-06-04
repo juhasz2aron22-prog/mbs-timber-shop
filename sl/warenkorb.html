@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naročilo &amp; predplačilo — MBS Timber Handels GmbH</title>
+  <meta name="description" content="Vaša kalkulacija po meri: preverite postavke, oddajte zavezujoče naročilo in 50 % plačajte vnaprej prek spleta — preostalih 50 % ob dostavi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/img-map.js"></script>
+  <script defer src="../assets/products.sl.js"></script>
+  <script defer src="../assets/app.js"></script>
+  <script defer src="../assets/scroll.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="MBS Timber Handels GmbH — Domov">
+        <span class="brand__mark">MBS Timber</span>
+        <span class="brand__sub">Handels GmbH · Guttaring · Koroška</span>
+      </a>
+      <nav class="register-nav" aria-label="Asortiment">
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="ueber-uns.html">O nas</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+43426251255" aria-label="Pokličite: +43 4262 51 255">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          +43 4262 51 255
+        </a>
+        <div class="lang-switch" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+        <a class="cart-btn" href="warenkorb.html" aria-label="Naročilo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h2l1.5 10.5a1.5 1.5 0 0 0 1.5 1.3h7.5a1.5 1.5 0 0 0 1.5-1.2L20 8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+          <span class="cart-btn__label">Naročilo</span>
+          <span class="cart-count" id="cart-count" data-empty="true" aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Odpri meni" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigacija">
+    <div class="mobile-menu__head">
+      <span class="brand__mark serif">MBS Timber</span>
+      <button class="nav-toggle" data-close-menu aria-label="Zapri meni">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <ol>
+      <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+      <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+      <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+      <li><a href="sortiment.html?kat=04">Letve</a></li>
+      <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+    </ol>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--mobile" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+
+      <a href="ueber-uns.html">O nas</a> · <a href="qualitaet.html">Kakovost</a> · <a href="kontakt.html">Kontakt</a><br>
+      <a href="tel:+43426251255">+43 4262 51 255</a> · <a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a>
+    </div>
+  </div>
+
+  <main id="main" style="padding-top:clamp(96px,12vh,140px)">
+    <section class="section--tight">
+      <div class="container">
+        <p class="breadcrumb mb-2" data-reveal="fade" data-reveal-once><a href="index.html">Domov</a> / Naročilo</p>
+        <h1 class="h1 mb-2" data-reveal="up" data-reveal-once id="page-h1">Naročilo &amp; predplačilo</h1>
+        <div class="steps-progress" id="steps">
+          <span data-step="korb" class="is-active">1 · Postavke</span>
+          <span data-step="kasse">2 · Predplačilo</span>
+          <span data-step="ok">3 · Potrditev</span>
+        </div>
+        <div id="root" class="mt-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="footer-col footer-brand">
+        <span class="brand__mark serif">MBS Timber</span>
+        <p class="tagline">Več kot le žaga.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Asortiment</h4>
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <dl class="footer-contact">
+          <dd>MBS Timber Handels GmbH</dd>
+          <dt>Naslov</dt><dd>Hollersberg 28<br>9334 Guttaring · Koroška</dd>
+          <dt>Telefon</dt><dd><a href="tel:+43426251255">+43 4262 51 255</a></dd>
+          <dt>E-pošta</dt><dd><a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a></dd>
+          <dt>Delovni čas</dt><dd>Pon–pet 07:00–15:00</dd>
+        </dl>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>Obrat</h4>
+        <p class="ink-soft">Žaga in trgovina z lesom v srcu Koroške. Žagan les, lepljen les in skobljan les za lesene gradnje, tesarstvo in montažno gradnjo — natančno žagano, dostavljeno pravočasno.</p>
+        <p class="mt-2"><a class="link-arrow" href="ueber-uns.html">O nas <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <span>© 2026 MBS Timber Handels GmbH · Več kot le žaga</span>
+      <span><a href="impressum.html">Impresum</a><a href="datenschutz.html">Politika zasebnosti</a><a href="agb.html">Splošni pogoji</a></span>
+    </div>
+  </footer>
+
+  <script>
+    window.MBS_PAGE_INIT = function (MBS) {
+      var root = document.getElementById("root");
+      var stepsEl = document.getElementById("steps");
+      var view = "korb";
+      var lastOrder = null;
+      var P = window.MBS_PREIS || { ust: 0.2, anzahlung: 0.5 };
+
+      function setStep(name) {
+        view = name;
+        stepsEl.querySelectorAll("span").forEach(function (s) {
+          s.classList.toggle("is-active", s.getAttribute("data-step") === name);
+        });
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function totals() {
+        var cart = MBS.getCart();
+        var netto = cart.reduce(function (s, i) { return s + (i.preis || 0) * i.menge; }, 0);
+        var ust = netto * (P.ust != null ? P.ust : 0.2);
+        var brutto = netto + ust;
+        var anz = brutto * (P.anzahlung != null ? P.anzahlung : 0.5);
+        return { netto: netto, ust: ust, brutto: brutto, anzahlung: anz, rest: brutto - anz };
+      }
+
+      function meta(item) {
+        var parts = [];
+        if (item.holzart) parts.push(item.holzart);
+        if (item.querschnitt) parts.push(item.querschnitt + " mm");
+        if (item.laenge) parts.push((typeof item.laenge === "number" ? String(item.laenge).replace(".", ",") : item.laenge) + " m");
+        parts.push(item.menge + " kos");
+        return parts.join(" · ");
+      }
+
+      function lineHTML(item) {
+        var key = MBS.lineKey(item);
+        var sum = (item.preis || 0) * item.menge;
+        return '' +
+          '<div class="cart-line" data-key="' + key + '">' +
+            '<div class="cart-line__media cut"><img src="' + window.MBS_bild(item.id) + '" alt="' + item.name + '" loading="lazy"></div>' +
+            '<div class="cart-line__info">' +
+              '<div class="cart-line__name">' + item.name + '</div>' +
+              '<div class="cart-line__meta">' + item.id + ' · ' + meta(item) + '</div>' +
+              '<button class="cart-line__remove" data-remove="' + key + '">Odstrani</button>' +
+            '</div>' +
+            '<div class="cart-line__end">' +
+              '<div class="stepper"><button type="button" data-dec="' + key + '" aria-label="manj">–</button>' +
+                '<input type="number" min="1" value="' + item.menge + '" data-qty="' + key + '" inputmode="numeric">' +
+                '<button type="button" data-inc="' + key + '" aria-label="več">+</button></div>' +
+              '<div class="price"><span class="price__val" style="font-size:1.2rem">' + MBS.formatEUR(sum) + '</span></div>' +
+            '</div>' +
+          '</div>';
+      }
+
+      function summaryHTML(t) {
+        return '' +
+          '<div class="cart-summary">' +
+            '<div class="cart-summary__row"><span>Vmesni seštevek (neto)</span><span class="tnum">' + MBS.formatEUR(t.netto) + '</span></div>' +
+            '<div class="cart-summary__row"><span>+ 20 % DDV</span><span class="tnum">' + MBS.formatEUR(t.ust) + '</span></div>' +
+            '<div class="cart-summary__total"><span>Skupaj (bruto)</span><span class="tnum">' + MBS.formatEUR(t.brutto) + '</span></div>' +
+          '</div>' +
+          '<div class="pay-split">' +
+            '<div class="calc__pay calc__pay--now"><div class="lbl">Predplačilo zdaj · 50 %</div><div class="val tnum">' + MBS.formatEUR(t.anzahlung) + '</div><div class="sub">prek spleta ob naročilu</div></div>' +
+            '<div class="calc__pay"><div class="lbl">Preostali znesek · 50 %</div><div class="val tnum">' + MBS.formatEUR(t.rest) + '</div><div class="sub">ob dostavi</div></div>' +
+          '</div>';
+      }
+
+      // ----- VIEW 1: Postavke -----
+      function renderKorb() {
+        var cart = MBS.getCart();
+        if (!cart.length) {
+          root.innerHTML = '<div class="cart-empty" data-reveal="up">' +
+            '<p class="h2 mb-2">Še nobena postavka ni izračunana.</p>' +
+            '<p class="ink-soft mb-3 measure" style="margin-inline:auto">Konfigurirajte svoj les po meri — kalkulator takoj prikaže ceno in predplačilo.</p>' +
+            '<a class="btn btn-primary" href="sortiment.html">K asortimentu</a></div>';
+          document.dispatchEvent(new Event("mbs:rescan"));
+          return;
+        }
+        var t = totals();
+        var minWert = P.mindestbestellwert || 0;
+        var unter = t.netto < minWert;
+        root.innerHTML = '' +
+          '<p class="lead measure ink-soft mb-3" data-reveal="up">Preverjene postavke po meri. Ob naročilu plačate <b style="color:var(--ink)">50 % vnaprej prek spleta</b>, preostalih 50 % ob dostavi.</p>' +
+          '<div class="cart-list">' + cart.map(lineHTML).join("") + '</div>' +
+          summaryHTML(t) +
+          (unter
+            ? '<p class="minhint">Najnižja vrednost naročila za izdelavo po meri: <b>' + MBS.formatEUR(minWert) + ' neto</b> — manjka še <b>' + MBS.formatEUR(minWert - t.netto) + '</b>. Prosimo, povečajte mero ali količino.</p>'
+              + '<div class="btn-row mt-3"><button class="btn btn-primary" disabled aria-disabled="true" style="opacity:.45;cursor:not-allowed">Zavezujoče naroči &amp; plačaj predplačilo</button>'
+              + '<a class="btn btn-ghost" href="sortiment.html">Nadaljuj s konfiguracijo</a></div>'
+            : '<div class="btn-row mt-3"><button class="btn btn-primary" id="to-kasse">Zavezujoče naroči &amp; plačaj predplačilo</button>'
+              + '<a class="btn btn-ghost" href="sortiment.html">Nadaljuj s konfiguracijo</a></div>');
+
+        root.querySelectorAll("[data-inc]").forEach(function (b) { b.addEventListener("click", function () { var k = b.getAttribute("data-inc"); var it = find(k); if (it) MBS.setMenge(k, it.menge + 1); }); });
+        root.querySelectorAll("[data-dec]").forEach(function (b) { b.addEventListener("click", function () { var k = b.getAttribute("data-dec"); var it = find(k); if (it) MBS.setMenge(k, Math.max(1, it.menge - 1)); }); });
+        root.querySelectorAll("[data-qty]").forEach(function (inp) { inp.addEventListener("change", function () { MBS.setMenge(inp.getAttribute("data-qty"), Math.max(1, parseInt(inp.value, 10) || 1)); }); });
+        root.querySelectorAll("[data-remove]").forEach(function (b) { b.addEventListener("click", function () { MBS.removeFromCart(b.getAttribute("data-remove")); }); });
+        var toKasse = document.getElementById("to-kasse");
+        if (toKasse) toKasse.addEventListener("click", function () { setStep("kasse"); });
+        document.dispatchEvent(new Event("mbs:rescan"));
+      }
+
+      // ----- VIEW 2: Blagajna / Predplačilo -----
+      function renderKasse() {
+        var t = totals();
+        root.innerHTML = '' +
+          '<div class="split" style="align-items:start;gap:clamp(2rem,4vw,4rem)">' +
+            '<div data-reveal="up">' +
+              '<div class="marker mb-3"><span>Naročnik &amp; dostava</span></div>' +
+              '<form class="form" id="order-form" novalidate>' +
+                '<div class="field"><label for="firma">Podjetje</label><input id="firma" name="firma" autocomplete="organization" required></div>' +
+                '<div class="field"><label for="name">Kontaktna oseba</label><input id="name" name="name" autocomplete="name" required></div>' +
+                '<div class="field"><label for="email">E-pošta</label><input id="email" name="email" type="email" autocomplete="email" required></div>' +
+                '<div class="field"><label for="tel">Telefon</label><input id="tel" name="tel" type="tel" autocomplete="tel" required></div>' +
+                '<div class="field field--full"><label for="strasse">Naslov dostave · ulica &amp; št.</label><input id="strasse" name="strasse" autocomplete="street-address" required></div>' +
+                '<div class="field"><label for="plz">Poštna št.</label><input id="plz" name="plz" autocomplete="postal-code" required></div>' +
+                '<div class="field"><label for="ort">Kraj</label><input id="ort" name="ort" autocomplete="address-level2" required></div>' +
+                '<div class="field field--full"><label for="nachricht">Opomba (neobvezno)</label><textarea id="nachricht" name="nachricht" placeholder="Želeni termin, mesto razkladanja, opombe …"></textarea></div>' +
+
+                '<div class="field field--full"><label>Način plačila predplačila</label>' +
+                  '<div class="segmented" id="payseg" role="radiogroup" style="margin-top:.4rem">' +
+                    '<button type="button" class="seg-pay" data-val="Kreditkarte" aria-pressed="true">Kreditna kartica</button>' +
+                    '<button type="button" class="seg-pay" data-val="SEPA-Lastschrift" aria-pressed="false">Direktna obremenitev SEPA</button>' +
+                    '<button type="button" class="seg-pay" data-val="Sofort / Klarna" aria-pressed="false">Sofort / Klarna</button>' +
+                  '</div>' +
+                '</div>' +
+                '<div class="field field--full"><label class="avail" style="text-transform:none;letter-spacing:0;color:var(--ink-faint)"><input type="checkbox" id="agb" required style="width:auto;margin-right:.6em"> Naročam zavezujoče in sprejemam <a href="agb.html" target="_blank" style="color:var(--accent-bright)">Splošne pogoje &amp; pouk o pravici do odstopa</a>.</label></div>' +
+              '</form>' +
+              '<p class="calc__hint">Opomba: To je demo predplačilo — dejansko plačilo se ne izvede. Za delovanje v živo bo priključen ponudnik plačilnih storitev (Stripe, Klarna, PayPal).</p>' +
+            '</div>' +
+
+            '<aside data-reveal="up" data-delay="1">' +
+              '<div class="marker mb-3"><span>Vaše naročilo</span></div>' +
+              '<div class="cart-list" style="border-top:1px solid var(--line)">' + MBS.getCart().map(function (i) {
+                return '<div class="cart-line" style="grid-template-columns:1fr auto;gap:1rem"><div class="cart-line__info"><div class="cart-line__name" style="font-size:1.05rem">' + i.name + '</div><div class="cart-line__meta">' + meta(i) + '</div></div><div class="price"><span class="price__val" style="font-size:1.05rem">' + MBS.formatEUR((i.preis || 0) * i.menge) + '</span></div></div>';
+              }).join("") + '</div>' +
+              summaryHTML(t) +
+              '<button class="btn btn-primary" id="pay-btn" style="width:100%;justify-content:center;margin-top:1.4rem">Plačaj predplačilo ' + MBS.formatEUR(t.anzahlung) + '</button>' +
+              '<button class="btn btn-ghost" id="back-korb" style="width:100%;justify-content:center;margin-top:.7rem">Nazaj</button>' +
+            '</aside>' +
+          '</div>';
+
+        root.querySelectorAll(".seg-pay").forEach(function (b) {
+          b.addEventListener("click", function () {
+            root.querySelectorAll(".seg-pay").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+            b.setAttribute("aria-pressed", "true");
+          });
+        });
+        document.getElementById("back-korb").addEventListener("click", function () { setStep("korb"); });
+        document.getElementById("pay-btn").addEventListener("click", function () {
+          var form = document.getElementById("order-form");
+          if (!form.checkValidity()) { form.reportValidity(); return; }
+          var fd = new FormData(form);
+          var pay = (root.querySelector('.seg-pay[aria-pressed="true"]') || {}).getAttribute ? root.querySelector('.seg-pay[aria-pressed="true"]').getAttribute("data-val") : "Kreditkarte";
+          lastOrder = {
+            nr: "MBS-" + (new Date().getFullYear()) + "-" + Math.floor(1000 + Math.random() * 9000),
+            firma: fd.get("firma"), name: fd.get("name"), email: fd.get("email"),
+            ort: fd.get("plz") + " " + fd.get("ort"), zahlart: pay,
+            totals: totals(), positionen: MBS.getCart().length
+          };
+          MBS.clearCart();
+          setStep("ok");
+        });
+        document.dispatchEvent(new Event("mbs:rescan"));
+      }
+
+      // ----- VIEW 3: Potrditev -----
+      function renderOk() {
+        var o = lastOrder;
+        if (!o) { setStep("korb"); return; }
+        root.innerHTML = '' +
+          '<div class="confirm" data-reveal="up">' +
+            '<div class="confirm__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5L20 6"/></svg></div>' +
+            '<h2 class="h2 mb-2">Najlepša hvala, ' + (o.name || "") + '!</h2>' +
+            '<p class="lead ink-soft">Vaše zavezujoče naročilo <b style="color:var(--ink)">' + o.nr + '</b> je prejeto. Termin dostave in končno ceno potrdimo v delovnih dneh v roku 24 ur.</p>' +
+            '<div class="pay-split" style="text-align:left;margin-top:2rem">' +
+              '<div class="calc__pay calc__pay--now"><div class="lbl">Predplačilo prejeto · 50 %</div><div class="val tnum">' + MBS.formatEUR(o.totals.anzahlung) + '</div><div class="sub">' + o.zahlart + ' · demo</div></div>' +
+              '<div class="calc__pay"><div class="lbl">Preostali znesek · 50 %</div><div class="val tnum">' + MBS.formatEUR(o.totals.rest) + '</div><div class="sub">plačljivo ob dostavi</div></div>' +
+            '</div>' +
+            '<p class="calc__hint" style="text-align:left">Potrditev pošljemo na ' + (o.email || "vašo e-pošto") + '. Dostava na ' + (o.ort || "vaš naslov") + '. ' + o.positionen + ' postavka(e) · skupaj ' + MBS.formatEUR(o.totals.brutto) + '.</p>' +
+            '<div class="btn-row mt-3" style="justify-content:center"><a class="btn btn-primary" href="sortiment.html">Naprej k asortimentu</a><a class="btn btn-ghost" href="index.html">Na domačo stran</a></div>' +
+          '</div>';
+        document.dispatchEvent(new Event("mbs:rescan"));
+      }
+
+      function find(key) { return MBS.getCart().find(function (i) { return MBS.lineKey(i) === key; }); }
+
+      function render() {
+        if (view === "korb") renderKorb();
+        else if (view === "kasse") renderKasse();
+        else renderOk();
+      }
+
+      render();
+      document.addEventListener("mbs:cartchange", function () { if (view === "korb") renderKorb(); });
+    };
+  </script>
+
+</body>
+</html>

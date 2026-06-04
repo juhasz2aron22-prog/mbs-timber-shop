@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ponudba — MBS Timber Handels GmbH</title>
+  <meta name="description" content="Ponudba MBS Timber: žagan les, lepljen les/BSH, skobljan les, letve in izdelava po meri — naročite na spletu ali zahtevajte ponudbo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/img-map.js"></script>
+  <script defer src="../assets/products.sl.js"></script>
+  <script defer src="../assets/app.js"></script>
+  <script defer src="../assets/scroll.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="MBS Timber Handels GmbH — Domov">
+        <span class="brand__mark">MBS Timber</span>
+        <span class="brand__sub">Handels GmbH · Guttaring · Koroška</span>
+      </a>
+      <nav class="register-nav" aria-label="Ponudba">
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="ueber-uns.html">O nas</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+43426251255" aria-label="Pokličite: +43 4262 51 255">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          +43 4262 51 255
+        </a>
+        <div class="lang-switch" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+        <a class="cart-btn" href="warenkorb.html" aria-label="Naročilo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h2l1.5 10.5a1.5 1.5 0 0 0 1.5 1.3h7.5a1.5 1.5 0 0 0 1.5-1.2L20 8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+          <span class="cart-btn__label">Naročilo</span>
+          <span class="cart-count" id="cart-count" data-empty="true" aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Odpri meni" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigacija">
+    <div class="mobile-menu__head">
+      <span class="brand__mark serif">MBS Timber</span>
+      <button class="nav-toggle" data-close-menu aria-label="Zapri meni">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <ol>
+      <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+      <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+      <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+      <li><a href="sortiment.html?kat=04">Letve</a></li>
+      <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+    </ol>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--mobile" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+
+      <a href="ueber-uns.html">O nas</a> · <a href="qualitaet.html">Kakovost</a> · <a href="kontakt.html">Kontakt</a><br>
+      <a href="tel:+43426251255">+43 4262 51 255</a> · <a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="page-hero__media" data-par="0.14"><img src="../assets/img/lumberyard.jpg" alt="Skladišče žaganega lesa pri MBS Timber" fetchpriority="high" decoding="async"></div>
+      <div class="page-hero__scrim"></div>
+      <div class="page-hero__inner">
+        <p class="breadcrumb" data-reveal="fade" data-reveal-once><a href="index.html">Domov</a> / <a href="sortiment.html">Ponudba</a><span id="sort-crumb"></span></p>
+        <h1 class="display page-hero__title" id="sort-title" data-reveal="up" data-reveal-once>Ponudba</h1>
+        <p class="lead measure mt-2" id="sort-intro" data-reveal="up" data-reveal-once>Naša ponudba iz koroškega iglavca — od žagano hrapavega žaganega lesa do lepljenega nosilca. Vse nastavite po meri — cena se izračuna v živo, plačate 50 % are, preostanek ob dostavi.</p>
+      </div>
+    </section>
+
+    <section class="section--tight light">
+      <div class="container">
+        <div class="filterbar" id="filterbar" role="tablist" aria-label="Filtriraj ponudbo">
+          <button data-kat="alle" aria-current="true">Vse</button>
+          <button data-kat="01">Žagan les</button>
+          <button data-kat="02">Lepljen les / BSH</button>
+          <button data-kat="03">Skobljan les</button>
+          <button data-kat="04">Letve</button>
+          <button data-kat="05">Izdelava po meri</button>
+        </div>
+
+        <p class="kicker mb-3" id="result-count"></p>
+
+        <div class="plates" id="plates"></div>
+      </div>
+    </section>
+
+    <section class="cta section">
+      <div class="cta__media" data-par="0.1"><img src="../assets/img/carpenter-2.jpg" alt="Svetovanje v delavnici" loading="lazy" decoding="async"></div>
+      <div class="cta__scrim"></div>
+      <div class="container">
+        <div class="cta__inner">
+          <div data-reveal="up">
+            <p class="eyebrow mb-3">Ne najdete prave mere?</p>
+            <h2 class="h1">Poseben prerez po izmeri.</h2>
+            <p class="lead measure mt-3 ink-soft">Nadmerne dolžine, posebni prerezi in projektni razrez po vaših načrtih — vašo ponudbo izračunamo pravočasno.</p>
+          </div>
+          <div class="btn-row" data-reveal="up" style="justify-content:flex-end">
+            <a class="btn btn-primary" href="kontakt.html">Zahtevaj ponudbo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="footer-col footer-brand">
+        <span class="brand__mark serif">MBS Timber</span>
+        <p class="tagline">Več kot le žaga.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ponudba</h4>
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <dl class="footer-contact">
+          <dd>MBS Timber Handels GmbH</dd>
+          <dt>Naslov</dt><dd>Hollersberg 28<br>9334 Guttaring · Koroška</dd>
+          <dt>Telefon</dt><dd><a href="tel:+43426251255">+43 4262 51 255</a></dd>
+          <dt>E-pošta</dt><dd><a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a></dd>
+          <dt>Delovni čas</dt><dd>Pon–Pet 07:00–15:00</dd>
+        </dl>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>Obrat</h4>
+        <p class="ink-soft">Žaga in trgovina z lesom v srcu Koroške. Žagan les, lepljen les in skobljan les za lesene gradnje, tesarstvo in montažno gradnjo — natančno žagano, pravočasno dostavljeno.</p>
+        <p class="mt-2"><a class="link-arrow" href="ueber-uns.html">O nas <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <span>© 2026 MBS Timber Handels GmbH · Več kot le žaga</span>
+      <span><a href="impressum.html">Impresum</a><a href="datenschutz.html">Politika zasebnosti</a><a href="agb.html">Splošni pogoji</a></span>
+    </div>
+  </footer>
+
+  <script>
+    window.MBS_PAGE_INIT = function (MBS) {
+      var products = MBS.products();
+      var platesEl = document.getElementById("plates");
+      var countEl = document.getElementById("result-count");
+      var bar = document.getElementById("filterbar");
+
+      function qsRange(arr) {
+        if (!arr || !arr.length) return "";
+        if (arr.length === 1) return arr[0];
+        return arr[0] + " – " + arr[arr.length - 1];
+      }
+      function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+
+      function plateHTML(p) {
+        var bild = window.MBS_bild(p.id);
+        var k = MBS.kalkulation({ holzart: "Fichte", bearbeitung: p.bearbeitung, kategorie: p.kategorie, breite: 100, hoehe: 100, laenge: 1, menge: 1 });
+        var priceBlock = '<span class="price"><span class="price__val">od ' + MBS.formatEUR(k.preisM3) + '</span><span class="price__unit">/ m³</span></span>';
+        var availClass = (p.verfuegbar === "Izdelava po meri") ? "avail avail--order" : "avail";
+        var action = '<a class="btn btn-primary" href="produkt.html?id=' + p.id + '">Nastavi &amp; izračunaj</a>';
+        var qsmm = (p.querschnitte[0] === "po izmeri" || p.querschnitte[0] === "po načrtu")
+          ? qsRange(p.querschnitte) : qsRange(p.querschnitte) + " mm";
+        return '' +
+          '<article class="plate" data-reveal="up" data-product-scope>' +
+            '<a class="plate__media cut" href="produkt.html?id=' + p.id + '" aria-label="Ogled: ' + esc(p.name) + '">' +
+              '<img src="' + bild + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async">' +
+              '<span class="plate__id">' + p.id + '</span>' +
+            '</a>' +
+            '<div class="plate__body">' +
+              '<span class="plate__cat">' + esc(p.kategorieName) + '</span>' +
+              '<h3 class="plate__name"><a href="produkt.html?id=' + p.id + '">' + esc(p.name) + '</a></h3>' +
+              '<p class="plate__desc">' + esc(p.beschreibung) + '</p>' +
+              '<div class="plate__specs">' +
+                '<span><b>Vrsta lesa</b> ' + p.holzarten.join(" · ") + '</span>' +
+                '<span><b>Prerez</b> ' + qsmm + '</span>' +
+                '<span><b>Izvedba</b> ' + p.bearbeitung + '</span>' +
+              '</div>' +
+              '<div class="plate__foot">' + priceBlock +
+                '<span class="' + availClass + '">' + p.verfuegbar + '</span>' + action +
+              '</div>' +
+            '</div>' +
+          '</article>';
+      }
+
+      function render(kat) {
+        var list = (kat === "alle") ? products : products.filter(function (p) { return p.kategorie === kat; });
+        var customCard = '<a class="plate plate--custom" href="produkt.html?id=MA-501">' +
+          '<span class="plate--custom__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="8" width="20" height="8" rx="1"/><path d="M6 8v3M10 8v4M14 8v3M18 8v4"/></svg></span>' +
+          '<span class="plate--custom__body">' +
+            '<span class="plate__cat">Individualne mere</span>' +
+            '<span class="plate__name" style="display:block">Nastavite les po svoji meri</span>' +
+            '<span class="ink-soft" style="display:block;line-height:1.5">Prosto izberite širino, višino, dolžino in vrsto lesa — kalkulator takoj prikaže ceno, prostornino in 50 % aro.</span>' +
+          '</span>' +
+          '<span class="btn btn-primary">Odpri konfigurator ' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
+        '</a>';
+        platesEl.innerHTML = customCard + list.map(plateHTML).join("");
+        countEl.textContent = list.length + (list.length === 1 ? " postavka" : (list.length === 2 ? " postavki" : (list.length <= 4 ? " postavke" : " postavk"))) +
+          (kat === "alle" ? "" : " · " + (list[0] ? list[0].kategorieName : ""));
+        var kn = (kat === "alle") ? "Ponudba" : (list[0] ? list[0].kategorieName : "Ponudba");
+        var titleEl = document.getElementById("sort-title");
+        var crumbEl = document.getElementById("sort-crumb");
+        if (titleEl) titleEl.textContent = kn;
+        if (crumbEl) crumbEl.textContent = (kat === "alle") ? "" : " / " + kn;
+        document.dispatchEvent(new Event("mbs:rescan"));
+      }
+      function setActive(kat) {
+        bar.querySelectorAll("button").forEach(function (b) {
+          b.setAttribute("aria-current", b.getAttribute("data-kat") === kat ? "true" : "false");
+        });
+      }
+
+      bar.addEventListener("click", function (e) {
+        var btn = e.target.closest("button"); if (!btn) return;
+        var kat = btn.getAttribute("data-kat");
+        setActive(kat); render(kat);
+        history.replaceState(null, "", kat === "alle" ? "sortiment.html" : "sortiment.html?kat=" + kat);
+      });
+
+      var params = new URLSearchParams(location.search);
+      var startKat = params.get("kat");
+      if (["01","02","03","04","05"].indexOf(startKat) === -1) startKat = "alle";
+      setActive(startKat); render(startKat);
+    };
+  </script>
+
+</body>
+</html>

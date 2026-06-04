@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MBS Timber Handels GmbH — Mehr als ein Sägewerk</title>
+  <meta name="description" content="MBS Timber Handels GmbH in Guttaring, Kärnten: Schnittholz, Leimholz/BSH und Hobelware aus dem Herzen Kärntens — präzise gesägt, termingerecht geliefert. Online bestellen oder Maßanfertigung anfragen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/img-map.js"></script>
+  <script defer src="assets/products.js"></script>
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/scroll.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER (identisch alle Seiten) ===================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="MBS Timber Handels GmbH — Startseite">
+        <span class="brand__mark">MBS Timber</span>
+        <span class="brand__sub">Handels GmbH · Guttaring · Kärnten</span>
+      </a>
+      <nav class="register-nav" aria-label="Sortiment">
+        <ul>
+          <li><a href="sortiment.html?kat=01">Schnittholz</a></li>
+          <li><a href="sortiment.html?kat=02">Leimholz</a></li>
+          <li><a href="sortiment.html?kat=03">Hobelware</a></li>
+          <li><a href="sortiment.html?kat=04">Latten</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+43426251255" aria-label="Anrufen: +43 4262 51 255">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          +43 4262 51 255
+        </a>
+        <div class="lang-switch" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+        <a class="cart-btn" href="warenkorb.html" aria-label="Bestellung">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h2l1.5 10.5a1.5 1.5 0 0 0 1.5 1.3h7.5a1.5 1.5 0 0 0 1.5-1.2L20 8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+          <span class="cart-btn__label">Bestellung</span>
+          <span class="cart-count" id="cart-count" data-empty="true" aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation">
+    <div class="mobile-menu__head">
+      <span class="brand__mark serif">MBS Timber</span>
+      <button class="nav-toggle" data-close-menu aria-label="Menü schließen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <ol>
+      <li><a href="sortiment.html?kat=01">Schnittholz</a></li>
+      <li><a href="sortiment.html?kat=02">Leimholz / BSH</a></li>
+      <li><a href="sortiment.html?kat=03">Hobelware</a></li>
+      <li><a href="sortiment.html?kat=04">Latten</a></li>
+      <li><a href="sortiment.html?kat=05">Maßanfertigung</a></li>
+    </ol>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--mobile" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+      
+      <a href="ueber-uns.html">Über uns</a> · <a href="qualitaet.html">Qualität</a> · <a href="kontakt.html">Kontakt</a><br>
+      <a href="tel:+43426251255">+43 4262 51 255</a> · <a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__poster">
+        <img src="assets/img/hero.jpg" alt="Nadelwald in Kärnten — Herkunft des Holzes von MBS Timber" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero__video" id="hero-video"><div id="hero-yt"></div></div>
+      <div class="hero__scrim"></div>
+      <div class="hero__inner" style="text-shadow:0 2px 22px rgba(0,0,0,.6)">
+        <h1 class="display hero__title" data-reveal="up" data-reveal-once>Mehr als<br>ein Sägewerk.</h1>
+        <p class="lead hero__sub" data-reveal="up" data-reveal-once>Schnittholz, Leimholz und Hobelware aus dem Herzen Kärntens — präzise gesägt, technisch getrocknet, termingerecht geliefert. Jetzt nach Maß konfigurieren — 50 % online anzahlen, den Rest bei Lieferung.</p>
+        <div class="btn-row" data-reveal="up" data-reveal-once>
+          <a class="btn btn-primary" href="sortiment.html">Sortiment ansehen
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="kontakt.html">Angebot anfordern</a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><i></i> Scrollen</div>
+    </section>
+
+    <!-- ===================== MANIFEST / INTRO ===================== -->
+    <section class="section light">
+      <div class="container manifest">
+        <div data-reveal="up">
+          <p class="eyebrow mb-3">Werkphilosophie</p>
+          <p class="manifest__lead">Aus regionalem Nadelholz wird bei uns <em>präzise Konstruktion</em> — gesägt, getrocknet, gehobelt. Was der Wald hergibt, verlassen wir erst, wenn es maßhaltig ist.</p>
+        </div>
+        <div class="manifest__cols" data-reveal="up">
+          <div data-stagger>
+            <h4>Präzise gesägt</h4>
+            <p>Hochautomatisierter Maschinenpark für reproduzierbare Querschnitte und saubere Schnittbilder — Charge für Charge.</p>
+          </div>
+          <div data-stagger>
+            <h4>Technisch getrocknet</h4>
+            <p>Mehrschichtig getrocknetes Leimholz reißt deutlich weniger als Vollholz. Maßhaltigkeit, die man verbauen kann.</p>
+          </div>
+          <div data-stagger>
+            <h4>Termingerecht geliefert</h4>
+            <p>Verlässliche Lieferzeiten für Holzbau, Zimmerei und Fertighaushersteller — mit einem Ansprechpartner.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HERKUNFT-BAND ===================== -->
+    <section class="band band--tall" aria-label="Herkunft">
+      <div class="band__media" data-par="0.16"><img src="assets/img/forest.jpg" alt="Fichtenwald in Kärnten" loading="lazy" decoding="async"></div>
+      <div class="band__scrim"></div>
+      <div class="band__content">
+        <p class="eyebrow mb-3" data-reveal="fade">Herkunft · Kärntner Nadelwald</p>
+        <h2 class="band__statement" data-reveal="up">Jedes Brett beginnt im Wald vor unserer Tür.</h2>
+        <p class="lead measure mt-3" data-reveal="up">Wir beziehen Fichte, Tanne und Lärche aus der Region. Kurze Wege, bekannte Herkunft und ein Kreislauf vom Stamm bis zum Verpackungsholz — Mensch und Natur im Gleichgewicht.</p>
+        <p class="mt-3" data-reveal="up"><a class="link-arrow" href="qualitaet.html">Mehr zu Qualität &amp; Nachhaltigkeit <span class="arrow">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- ===================== SORTIMENT / KAPITEL ===================== -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="marker mb-2" data-reveal="fade"><span>Unser Sortiment</span></div>
+        <h2 class="h2 measure" data-reveal="up">Vom sägerauen Kantholz bis zum verleimten Binder.</h2>
+      </div>
+    </section>
+    <div class="chapters">
+      <a class="chapter" href="sortiment.html?kat=01">
+        <div class="chapter__media"><img src="assets/img/logs.jpg" alt="Schnittholz-Lager" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Schnittholz</span>
+          <h3 class="chapter__title">Kantholz, Bretter &amp; Prismen</h3>
+          <p class="chapter__desc">Sägerau aus Kärntner Nadelholz: Kantholz, Bretter, Verpackungsholz und Pfosten — die Basis für Bau und Verpackung.</p>
+          <div class="chapter__tags"><span>Fichte</span><span>Tanne</span><span>Lärche</span><span>sägerau</span></div>
+          <span class="link-arrow">Produkte ansehen <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=02">
+        <div class="chapter__media"><img src="assets/img/beams.jpg" alt="Brettschichtholz und Leimbinder" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Leimholz / BSH</span>
+          <h3 class="chapter__title">KVH, BSH &amp; Duo-Balken</h3>
+          <p class="chapter__desc">Mehrschichtig getrocknet und verleimt: Konstruktionsvollholz, Brettschichtholz und Duo-/Trio-Balken — rissarm, formstabil, hohe Spannweiten.</p>
+          <div class="chapter__tags"><span>technisch getrocknet</span><span>gehobelt</span><span>C24</span></div>
+          <span class="link-arrow">Produkte ansehen <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=03">
+        <div class="chapter__media"><img src="assets/img/planks.jpg" alt="Gehobelte Profilbretter" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Hobelware</span>
+          <h3 class="chapter__title">Profilbretter &amp; Saunaholz</h3>
+          <p class="chapter__desc">Sauber gehobelt und geschliffen: Nut- und Federbretter, Saunaprofile und glatte Saumbretter für Wand, Decke und Fassade.</p>
+          <div class="chapter__tags"><span>gehobelt</span><span>geschliffen</span><span>Sichtqualität</span></div>
+          <span class="link-arrow">Produkte ansehen <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=04">
+        <div class="chapter__media"><img src="assets/img/texture.jpg" alt="Latten und Leisten" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Latten</span>
+          <h3 class="chapter__title">Dach-, Konter- &amp; Rhombusleisten</h3>
+          <p class="chapter__desc">Rau, gehobelt oder geschliffen — genormte Dachlatten und profilierte Leisten für Lattung und moderne offene Fassaden.</p>
+          <div class="chapter__tags"><span>genormt</span><span>sortiert</span><span>Fassade</span></div>
+          <span class="link-arrow">Produkte ansehen <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=05">
+        <div class="chapter__media"><img src="assets/img/carpenter.jpg" alt="Maßanfertigung in der Werkstatt" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Maßanfertigung</span>
+          <h3 class="chapter__title">Sonderquerschnitt nach Aufmaß</h3>
+          <p class="chapter__desc">Nicht im Sortiment? Überlängen, Sonderquerschnitte und projektbezogener Abbund nach Ihren Plänen — mit persönlicher Beratung.</p>
+          <div class="chapter__tags"><span>nach Aufmaß</span><span>Abbund</span><span>Beratung</span></div>
+          <span class="link-arrow">Aufmaß anfragen <span class="arrow">→</span></span>
+        </div>
+      </a>
+    </div>
+
+    <!-- ===================== KENNZAHLEN-BAND ===================== -->
+    <section class="band" aria-label="Kennzahlen">
+      <div class="band__media" data-par="0.12"><img src="assets/img/sawmill.jpg" alt="Hochautomatisierter Maschinenpark im Sägewerk" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="eyebrow center mb-3" style="justify-content:center" data-reveal="fade">Das Werk in Zahlen</p>
+        <div class="kennzahlen mt-3" data-reveal="up">
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="35" data-count-suffix="">0</span><span class="unit">Jahre +</span></div>
+            <div class="kennzahl__label">Erfahrung im Holz</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="45000">0</span><span class="unit">m³ / Jahr</span></div>
+            <div class="kennzahl__label">Einschnitt-Kapazität</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="3">0</span><span class="unit">Holzarten</span></div>
+            <div class="kennzahl__label">Fichte · Tanne · Lärche</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="250">0</span><span class="unit">km</span></div>
+            <div class="kennzahl__label">Lieferradius regional</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROZESS / STICKY CROSSFADE ===================== -->
+    <section class="process section--flush light" aria-label="Vom Stamm zum Schnitt">
+      <div class="container">
+        <div class="process__inner">
+          <div class="process__track">
+            <div class="process__intro" style="padding-top:14vh">
+              <p class="eyebrow mb-3">Prozess</p>
+              <h2 class="h2">Vom Stamm<br>zum Schnitt.</h2>
+              <p class="lead measure-s mt-2 ink-soft">Vier Schritte vom Rundholz zur maßhaltigen Ware — scrollen Sie durch unseren Werksablauf.</p>
+            </div>
+            <article class="process__step is-active">
+              <span class="step-no">Rundholz</span>
+              <h3>Einkauf &amp; Sortierung</h3>
+              <p>Regionales Nadelholz wird übernommen, vermessen und nach Qualität und Holzart sortiert. Bekannte Herkunft, kurze Wege.</p>
+            </article>
+            <article class="process__step">
+              <span class="step-no">Einschnitt</span>
+              <h3>Präziser Einschnitt</h3>
+              <p>Der hochautomatisierte Maschinenpark schneidet reproduzierbare Querschnitte mit sauberem Schnittbild — Charge für Charge gleich.</p>
+            </article>
+            <article class="process__step">
+              <span class="step-no">Trocknung</span>
+              <h3>Technische Trocknung</h3>
+              <p>Kammergetrocknet auf definierte Holzfeuchte. So bleibt das Holz maßhaltig und reißt im verbauten Zustand deutlich weniger.</p>
+            </article>
+            <article class="process__step">
+              <span class="step-no">Veredelung</span>
+              <h3>Hobeln &amp; Verleimen</h3>
+              <p>Gehobelt, gefast, verleimt zu KVH, BSH und Profilware — fertig für Holzbau, Zimmerei und Fertighausbau.</p>
+            </article>
+            <div style="padding-bottom:14vh"></div>
+          </div>
+          <div class="process__media">
+            <div class="process__layer is-active"><img src="assets/img/logs-2.jpg" alt="Rundholz" loading="lazy"><div class="process__cap"><b>01</b> · Rundholz &amp; Sortierung</div></div>
+            <div class="process__layer"><img src="assets/img/sawmill-2.jpg" alt="Einschnitt" loading="lazy"><div class="process__cap"><b>02</b> · Einschnitt</div></div>
+            <div class="process__layer"><img src="assets/img/stack.jpg" alt="Trocknung" loading="lazy"><div class="process__cap"><b>03</b> · Technische Trocknung</div></div>
+            <div class="process__layer"><img src="assets/img/board.jpg" alt="Veredelung" loading="lazy"><div class="process__cap"><b>04</b> · Hobeln &amp; Verleimen</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT ===================== -->
+    <section class="band" aria-label="Mensch und Natur">
+      <div class="band__media" data-par="0.18"><img src="assets/img/grain.jpg" alt="Holzmaserung im Detail" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="statement" data-reveal="mask">„Mensch und Natur — <em>wir verarbeiten beides</em> mit demselben Respekt."</p>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta section">
+      <div class="cta__media" data-par="0.1"><img src="assets/img/house.jpg" alt="Holzbau mit Konstruktionsholz von MBS Timber" loading="lazy" decoding="async"></div>
+      <div class="cta__scrim"></div>
+      <div class="container">
+        <div class="cta__inner">
+          <div data-reveal="up">
+            <p class="eyebrow mb-3">Holz nach Maß · 50 % Anzahlung</p>
+            <h2 class="h1">Konfigurieren, berechnen — mit 50 % Anzahlung bestellen.</h2>
+            <p class="lead measure mt-3 ink-soft">Stellen Sie Holzart, Querschnitt und Länge selbst ein — der Kalkulator zeigt sofort den Preis. Sie zahlen 50 % online an, die restlichen 50 % bei Lieferung.</p>
+          </div>
+          <div class="btn-row" data-reveal="up" style="justify-content:flex-end">
+            <a class="btn btn-primary" href="sortiment.html">Zum Sortiment</a>
+            <a class="btn btn-ghost" href="kontakt.html">Beratung</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER (identisch alle Seiten) ===================== -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="footer-col footer-brand">
+        <span class="brand__mark serif">MBS Timber</span>
+        <p class="tagline">Mehr als ein Sägewerk.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sortiment</h4>
+        <ul>
+          <li><a href="sortiment.html?kat=01">Schnittholz</a></li>
+          <li><a href="sortiment.html?kat=02">Leimholz / BSH</a></li>
+          <li><a href="sortiment.html?kat=03">Hobelware</a></li>
+          <li><a href="sortiment.html?kat=04">Latten</a></li>
+          <li><a href="sortiment.html?kat=05">Maßanfertigung</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <dl class="footer-contact">
+          <dd>MBS Timber Handels GmbH</dd>
+          <dt>Adresse</dt><dd>Hollersberg 28<br>9334 Guttaring · Kärnten</dd>
+          <dt>Telefon</dt><dd><a href="tel:+43426251255">+43 4262 51 255</a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a></dd>
+          <dt>Öffnungszeiten</dt><dd>Mo–Fr 07:00–15:00</dd>
+        </dl>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>Werk</h4>
+        <p class="ink-soft">Sägewerk und Holzhandel im Herzen Kärntens. Schnittholz, Leimholz und Hobelware für Holzbau, Zimmerei und Fertighausbau — präzise gesägt, termingerecht geliefert.</p>
+        <p class="mt-2"><a class="link-arrow" href="ueber-uns.html">Über uns <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <span>© 2026 MBS Timber Handels GmbH · Mehr als ein Sägewerk</span>
+      <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></span>
+    </div>
+  </footer>
+
+  <!-- ===================== Hero-Hintergrundvideo (YouTube) ===================== -->
+  <script>
+    (function () {
+      var START = 17, VIDEO_ID = "SXu-oLai9pg";
+      var wrap = document.getElementById("hero-video");
+      if (!wrap || window.matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+
+      function boot() {
+        new YT.Player("hero-yt", {
+          videoId: VIDEO_ID,
+          host: "https://www.youtube-nocookie.com",
+          playerVars: {
+            autoplay: 1, mute: 1, controls: 0, start: START,
+            modestbranding: 1, playsinline: 1, rel: 0, disablekb: 1,
+            fs: 0, iv_load_policy: 3, loop: 0
+          },
+          events: {
+            onReady: function (e) { e.target.mute(); e.target.playVideo(); wrap.classList.add("is-ready"); },
+            onStateChange: function (e) {
+              if (e.data === YT.PlayerState.ENDED) { e.target.seekTo(START, true); e.target.playVideo(); }
+              if (e.data === YT.PlayerState.PLAYING) { wrap.classList.add("is-ready"); }
+            },
+            onError: function () { wrap.classList.remove("is-ready"); } // Poster bleibt sichtbar
+          }
+        });
+      }
+
+      // IFrame-API laden (nur einmal)
+      if (window.YT && window.YT.Player) { boot(); }
+      else {
+        var prev = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = function () { if (typeof prev === "function") prev(); boot(); };
+        var s = document.createElement("script");
+        s.src = "https://www.youtube.com/iframe_api";
+        document.head.appendChild(s);
+      }
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About us — MBS Timber Handels GmbH · More than a sawmill</title>
+  <meta name="description" content="About MBS Timber Handels GmbH in Guttaring, Carinthia: a sawmill and timber trade with over 35 years of experience, a highly automated machine park and regional softwood — spruce, fir and larch for timber construction, carpentry and prefabricated house building.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/img-map.js"></script>
+  <script defer src="../assets/products.en.js"></script>
+  <script defer src="../assets/app.js"></script>
+  <script defer src="../assets/scroll.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER (identisch alle Seiten) ===================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="MBS Timber Handels GmbH — Home">
+        <span class="brand__mark">MBS Timber</span>
+        <span class="brand__sub">Handels GmbH · Guttaring · Carinthia</span>
+      </a>
+      <nav class="register-nav" aria-label="Product range">
+        <ul>
+          <li><a href="sortiment.html?kat=01">Sawn timber</a></li>
+          <li><a href="sortiment.html?kat=02">Glued laminated timber</a></li>
+          <li><a href="sortiment.html?kat=03">Planed timber</a></li>
+          <li><a href="sortiment.html?kat=04">Laths</a></li>
+          <li><a href="ueber-uns.html">About us</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+43426251255" aria-label="Call: +43 4262 51 255">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          +43 4262 51 255
+        </a>
+        <div class="lang-switch" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+        <a class="cart-btn" href="warenkorb.html" aria-label="Order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h2l1.5 10.5a1.5 1.5 0 0 0 1.5 1.3h7.5a1.5 1.5 0 0 0 1.5-1.2L20 8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+          <span class="cart-btn__label">Order</span>
+          <span class="cart-count" id="cart-count" data-empty="true" aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation">
+    <div class="mobile-menu__head">
+      <span class="brand__mark serif">MBS Timber</span>
+      <button class="nav-toggle" data-close-menu aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <ol>
+      <li><a href="sortiment.html?kat=01">Sawn timber</a></li>
+      <li><a href="sortiment.html?kat=02">Glued laminated timber / BSH</a></li>
+      <li><a href="sortiment.html?kat=03">Planed timber</a></li>
+      <li><a href="sortiment.html?kat=04">Laths</a></li>
+      <li><a href="sortiment.html?kat=05">Made to measure</a></li>
+    </ol>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--mobile" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+
+      <a href="ueber-uns.html">About us</a> · <a href="qualitaet.html">Quality</a> · <a href="kontakt.html">Contact</a><br>
+      <a href="tel:+43426251255">+43 4262 51 255</a> · <a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== PAGE-HERO ===================== -->
+    <section class="page-hero">
+      <div class="page-hero__media" data-par="0.14">
+        <img src="../assets/img/sawmill.jpg" alt="Highly automated machine park at the MBS Timber sawmill in Guttaring" fetchpriority="high" decoding="async">
+      </div>
+      <div class="page-hero__scrim"></div>
+      <div class="page-hero__inner">
+        <p class="breadcrumb" data-reveal="fade" data-reveal-once><a href="index.html">Home</a> · About us</p>
+        <p class="eyebrow mt-2" data-reveal="fade" data-reveal-once>MBS Timber Handels GmbH · Guttaring</p>
+        <h1 class="display page-hero__title" data-reveal="up" data-reveal-once>About us.</h1>
+      </div>
+    </section>
+
+    <!-- ===================== MANIFEST / INTRO ===================== -->
+    <section class="section">
+      <div class="container manifest">
+        <div data-reveal="up">
+          <p class="eyebrow mb-3">Who we are</p>
+          <p class="manifest__lead">We are <em>more than a sawmill</em>. From regional softwood we create precise construction — from the round log to dimensionally accurate goods, all under one roof in Guttaring.</p>
+        </div>
+        <div class="manifest__cols" data-reveal="up">
+          <div data-stagger>
+            <h4>Origin from the region</h4>
+            <p>Spruce, fir and larch from the forests of Carinthia. Short distances, known origin and a timber cycle from the log to the packaging timber.</p>
+          </div>
+          <div data-stagger>
+            <h4>Technology with experience</h4>
+            <p>Over 35 years of practice meet a highly automated machine park — for reproducible cross-sections and clean cutting patterns, batch after batch.</p>
+          </div>
+          <div data-stagger>
+            <h4>Reliability as our word</h4>
+            <p>One point of contact for timber construction, carpentry and prefabricated house manufacturers — from consultation through custom manufacturing to on-time delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ZEITLEISTE / FIRMENGESCHICHTE ===================== -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="marker mb-2" data-reveal="fade"><span>Our history · from sawmill to timber manufactory</span></div>
+        <h2 class="h2 measure mb-3" data-reveal="up">Grown with the wood — step by step.</h2>
+        <div class="timeline">
+          <div class="tl-item" data-reveal="up">
+            <span class="year">1989 — Founding</span>
+            <h3>A sawmill in Guttaring</h3>
+            <p>The story begins with a regional sawmill in the heart of Carinthia: round timber from the surrounding area, processed rough-sawn for construction and packaging. The foundation for everything that follows.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">2003 — Modernisation</span>
+            <h3>Highly automated machine park</h3>
+            <p>Investment in modern sawing and sorting technology makes reproducible cross-sections and clean cutting patterns the standard — precise, fast and identical batch after batch.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">2011 — Drying</span>
+            <h3>Technical drying facility</h3>
+            <p>With the drying chambers we bring the wood to a defined moisture content. This keeps it dimensionally stable and significantly reduces cracking once installed — quality you can build with.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">2018 — Refinement</span>
+            <h3>Glulam &amp; planing line</h3>
+            <p>Our own gluing and planing facility expands the range with KVH, glued laminated timber and profiled goods. From rough-sawn square timber to the glued beam, everything is created in-house.</p>
+          </div>
+          <div class="tl-item" data-reveal="up">
+            <span class="year">Today — More than a sawmill</span>
+            <h3>Sawmill, timber trade &amp; manufactory</h3>
+            <p>Around 45,000 m³ of cut per year, three wood species, a delivery radius of 250 km — and a team that personally accompanies every order. From the forest at our doorstep to the building site.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KENNZAHLEN-BAND ===================== -->
+    <section class="band" aria-label="Key figures">
+      <div class="band__media" data-par="0.12"><img src="../assets/img/lumberyard.jpg" alt="Timber storage and sawmill grounds of MBS Timber" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="eyebrow center mb-3" style="justify-content:center" data-reveal="fade">The mill in figures</p>
+        <div class="kennzahlen mt-3" data-reveal="up">
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="35">0</span><span class="unit">years +</span></div>
+            <div class="kennzahl__label">Experience in wood</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="45000">0</span><span class="unit">m³ / year</span></div>
+            <div class="kennzahl__label">Cutting capacity</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="3">0</span><span class="unit">wood species</span></div>
+            <div class="kennzahl__label">Spruce · Fir · Larch</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="250">0</span><span class="unit">km</span></div>
+            <div class="kennzahl__label">Regional delivery radius</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL A · MASCHINENPARK ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div data-reveal="left">
+          <p class="eyebrow mb-3">Highly automated machine park</p>
+          <h2 class="h2 mb-3">Technology that makes every cut repeatable.</h2>
+          <p class="lead ink-soft">Our machine park combines powerful sawing lines with automatic sorting. The result is reproducible cross-sections, clean cutting patterns and consistent quality — from the first to the last batch.</p>
+          <p class="mt-3 ink-soft">Where others have to re-measure, we deliver dimensional accuracy as standard. For our customers, high throughput means above all one thing: reliable delivery dates without compromising on precision.</p>
+          <p class="mt-3" data-reveal="up"><a class="link-arrow" href="qualitaet.html">More on quality &amp; processes <span class="arrow">→</span></a></p>
+        </div>
+        <div class="split--media" data-reveal="right">
+          <img src="../assets/img/sawmill-2.jpg" alt="Sawing line in the highly automated machine park of MBS Timber" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HERKUNFT-BAND ===================== -->
+    <section class="band band--tall" aria-label="Origin">
+      <div class="band__media" data-par="0.16"><img src="../assets/img/forest.jpg" alt="Spruce and larch forest in Carinthia" loading="lazy" decoding="async"></div>
+      <div class="band__scrim"></div>
+      <div class="band__content">
+        <p class="eyebrow mb-3" data-reveal="fade">Carinthia region · Origin</p>
+        <h2 class="band__statement" data-reveal="up">Every board begins in the forest at our doorstep.</h2>
+        <p class="lead measure mt-3" data-reveal="up">We source spruce, fir and larch from the region. Within a radius of around 250 km we know the origin of every log — short distances, grown trust and a cycle in which people and nature stay in balance.</p>
+        <p class="mt-3" data-reveal="up"><a class="link-arrow" href="qualitaet.html">Quality &amp; sustainability <span class="arrow">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL B · REGION / HERKUNFT ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div class="split--media" data-reveal="left">
+          <img src="../assets/img/forest-2.jpg" alt="Coniferous forest in Carinthia as the origin of MBS Timber's wood" loading="lazy" decoding="async">
+        </div>
+        <div data-reveal="right">
+          <p class="eyebrow mb-3">Rooted in Carinthia</p>
+          <h2 class="h2 mb-3">Regional wood you know.</h2>
+          <p class="lead ink-soft">Guttaring lies in the middle of a landscape that has lived from the forest for generations. This proximity is no coincidence, but principle: we know where our wood comes from and work with forestry partners to whom sustainable management is as important as it is to us.</p>
+          <p class="mt-3 ink-soft">Short transport routes protect the environment and ensure fresh, well-grown goods. This is how regional softwood becomes construction timber that timber construction, carpentry and prefabricated house building can rely on.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT ===================== -->
+    <section class="band" aria-label="People and nature">
+      <div class="band__media" data-par="0.18"><img src="../assets/img/grain.jpg" alt="Wood grain in detail" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="statement" data-reveal="mask">“People and nature — <em>we work with both</em> with the same respect.”</p>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL C · VERLÄSSLICHKEIT / TEAM ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div data-reveal="left">
+          <p class="eyebrow mb-3">Reliability &amp; consultation</p>
+          <h2 class="h2 mb-3">Behind every order there are people.</h2>
+          <p class="lead ink-soft">Wood is our craft — and so is the way we deal with our customers. At MBS Timber, a dedicated point of contact accompanies you from the first enquiry to delivery. No waiting loops, no anonymous numbers, but advice from people who understand the material.</p>
+          <p class="mt-3 ink-soft">Whether a standard cross-section from stock or a custom order to measure: we think along, find solutions and deliver on time. That is the reliability that has earned us long-standing partnerships.</p>
+          <p class="mt-3" data-reveal="up"><a class="link-arrow" href="kontakt.html">Talk to us <span class="arrow">→</span></a></p>
+        </div>
+        <div class="split--media" data-reveal="right">
+          <img src="../assets/img/workshop.jpg" alt="The MBS Timber team at work with wood in the workshop" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta section">
+      <div class="cta__media" data-par="0.1"><img src="../assets/img/house.jpg" alt="Timber construction with construction timber from MBS Timber" loading="lazy" decoding="async"></div>
+      <div class="cta__scrim"></div>
+      <div class="container">
+        <div class="cta__inner">
+          <div data-reveal="up">
+            <p class="eyebrow mb-3">Get to know us</p>
+            <h2 class="h1">A sawmill that thinks along — let's talk about your project.</h2>
+            <p class="lead measure mt-3 ink-soft">Whether in-stock goods from the range or made to measure: we advise you personally and deliver on time. Available Mon–Fri 07:00–15:00.</p>
+          </div>
+          <div class="btn-row" data-reveal="up" style="justify-content:flex-end">
+            <a class="btn btn-primary" href="sortiment.html">To the product range</a>
+            <a class="btn btn-ghost" href="kontakt.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER (identisch alle Seiten) ===================== -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="footer-col footer-brand">
+        <span class="brand__mark serif">MBS Timber</span>
+        <p class="tagline">More than a sawmill.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product range</h4>
+        <ul>
+          <li><a href="sortiment.html?kat=01">Sawn timber</a></li>
+          <li><a href="sortiment.html?kat=02">Glued laminated timber / BSH</a></li>
+          <li><a href="sortiment.html?kat=03">Planed timber</a></li>
+          <li><a href="sortiment.html?kat=04">Laths</a></li>
+          <li><a href="sortiment.html?kat=05">Made to measure</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <dl class="footer-contact">
+          <dd>MBS Timber Handels GmbH</dd>
+          <dt>Address</dt><dd>Hollersberg 28<br>9334 Guttaring · Carinthia</dd>
+          <dt>Phone</dt><dd><a href="tel:+43426251255">+43 4262 51 255</a></dd>
+          <dt>E-mail</dt><dd><a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a></dd>
+          <dt>Opening hours</dt><dd>Mon–Fri 07:00–15:00</dd>
+        </dl>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>Mill</h4>
+        <p class="ink-soft">Sawmill and timber trade in the heart of Carinthia. Sawn timber, glued laminated timber and planed timber for timber construction, carpentry and prefabricated house building — precisely sawn, delivered on time.</p>
+        <p class="mt-2"><a class="link-arrow" href="ueber-uns.html">About us <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <span>© 2026 MBS Timber Handels GmbH · More than a sawmill</span>
+      <span><a href="impressum.html">Imprint</a><a href="datenschutz.html">Privacy Policy</a><a href="agb.html">Terms &amp; Conditions</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

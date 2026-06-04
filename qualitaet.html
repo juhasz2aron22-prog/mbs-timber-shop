@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qualität &amp; Nachhaltigkeit — MBS Timber Handels GmbH</title>
+  <meta name="description" content="Qualität & Nachhaltigkeit bei MBS Timber in Guttaring, Kärnten: sortiertes Nadelholz, präziser Einschnitt, technische Trocknung, Hobeln & Verleimen — PEFC™-konform, CE-Kennzeichnung, Festigkeitsklasse C24. Regionale Beschaffung, kurze Wege, Kreislaufgedanke.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/img-map.js"></script>
+  <script defer src="assets/products.js"></script>
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/scroll.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER (identisch alle Seiten) ===================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="MBS Timber Handels GmbH — Startseite">
+        <span class="brand__mark">MBS Timber</span>
+        <span class="brand__sub">Handels GmbH · Guttaring · Kärnten</span>
+      </a>
+      <nav class="register-nav" aria-label="Sortiment">
+        <ul>
+          <li><a href="sortiment.html?kat=01">Schnittholz</a></li>
+          <li><a href="sortiment.html?kat=02">Leimholz</a></li>
+          <li><a href="sortiment.html?kat=03">Hobelware</a></li>
+          <li><a href="sortiment.html?kat=04">Latten</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+43426251255" aria-label="Anrufen: +43 4262 51 255">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          +43 4262 51 255
+        </a>
+        <div class="lang-switch" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+        <a class="cart-btn" href="warenkorb.html" aria-label="Bestellung">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h2l1.5 10.5a1.5 1.5 0 0 0 1.5 1.3h7.5a1.5 1.5 0 0 0 1.5-1.2L20 8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+          <span class="cart-btn__label">Bestellung</span>
+          <span class="cart-count" id="cart-count" data-empty="true" aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation">
+    <div class="mobile-menu__head">
+      <span class="brand__mark serif">MBS Timber</span>
+      <button class="nav-toggle" data-close-menu aria-label="Menü schließen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <ol>
+      <li><a href="sortiment.html?kat=01">Schnittholz</a></li>
+      <li><a href="sortiment.html?kat=02">Leimholz / BSH</a></li>
+      <li><a href="sortiment.html?kat=03">Hobelware</a></li>
+      <li><a href="sortiment.html?kat=04">Latten</a></li>
+      <li><a href="sortiment.html?kat=05">Maßanfertigung</a></li>
+    </ol>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--mobile" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+      
+      <a href="ueber-uns.html">Über uns</a> · <a href="qualitaet.html">Qualität</a> · <a href="kontakt.html">Kontakt</a><br>
+      <a href="tel:+43426251255">+43 4262 51 255</a> · <a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== PAGE-HERO ===================== -->
+    <section class="page-hero">
+      <div class="page-hero__media" data-par="0.14">
+        <img src="assets/img/grain.jpg" alt="Feine Holzmaserung im Detail — gewachsenes Nadelholz aus Kärnten" fetchpriority="high" decoding="async">
+      </div>
+      <div class="page-hero__scrim"></div>
+      <div class="page-hero__inner">
+        <p class="breadcrumb" data-reveal="fade" data-reveal-once><a href="index.html">Start</a> · Qualität &amp; Nachhaltigkeit</p>
+        <h1 class="display page-hero__title" data-reveal="up" data-reveal-once>Qualität &amp;<br>Nachhaltigkeit.</h1>
+      </div>
+    </section>
+
+    <!-- ===================== INTRO ===================== -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow mb-3" data-reveal="fade">Anspruch · vom Stamm bis zum Brett</p>
+        <p class="manifest__lead" data-reveal="up">Qualität entsteht bei uns nicht am Ende, sondern in <em>jedem Schritt</em> — vom sortierten Rundholz über den präzisen Einschnitt bis zur technischen Trocknung. Was unser Werk verlässt, ist maßhaltig, geprüft und verbaubereit.</p>
+        <p class="lead measure mt-3 ink-soft" data-reveal="up">Hochautomatisierter Maschinenpark, jahrzehntelange Erfahrung und regionales Nadelholz aus Fichte, Tanne und Lärche — für Holzbau, Zimmerei und Fertighaushersteller, die sich auf gleichbleibende Güte verlassen müssen.</p>
+      </div>
+    </section>
+
+    <!-- ===================== QUALITÄTS-/PROZESSSCHRITTE ===================== -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="marker mb-2" data-reveal="fade"><span>Werksablauf &amp; Güte</span></div>
+        <h2 class="h2 measure mb-3" data-reveal="up">Fünf Stufen bis zur maßhaltigen Ware.</h2>
+        <div class="steps-num" data-reveal="up">
+          <div class="step-card" data-stagger>
+            <h3>Sortierung</h3>
+            <p>Übernommenes Nadelholz wird vermessen und nach Holzart, Qualität und Verwendung sortiert. Bekannte Herkunft, lückenlose Zuordnung.</p>
+          </div>
+          <div class="step-card" data-stagger>
+            <h3>Einschnitt</h3>
+            <p>Der hochautomatisierte Maschinenpark schneidet reproduzierbare Querschnitte mit sauberem Schnittbild — Charge für Charge gleich.</p>
+          </div>
+          <div class="step-card" data-stagger>
+            <h3>Technische Trocknung</h3>
+            <p>Kammergetrocknet auf definierte Holzfeuchte. So bleibt das Holz maßhaltig und reißt im verbauten Zustand deutlich weniger.</p>
+          </div>
+          <div class="step-card" data-stagger>
+            <h3>Hobeln &amp; Verleimen</h3>
+            <p>Gehobelt, gefast und verleimt zu KVH, BSH und Profilware — präzise Oberflächen und formstabile Konstruktionsquerschnitte.</p>
+          </div>
+          <div class="step-card" data-stagger>
+            <h3>Endkontrolle</h3>
+            <p>Maßhaltigkeit, Festigkeitssortierung und Oberfläche werden vor der Auslieferung geprüft. Erst dann verlässt die Ware das Werk.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT-BAND ===================== -->
+    <section class="band band--tall" aria-label="Mensch und Natur">
+      <div class="band__media" data-par="0.16"><img src="assets/img/grain-2.jpg" alt="Holzmaserung als Sinnbild für gewachsene Qualität" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="statement" data-reveal="mask">„Mensch und Natur — <em>wir verarbeiten beides</em> mit demselben Respekt."</p>
+      </div>
+    </section>
+
+    <!-- ===================== NACHHALTIGKEIT ===================== -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow mb-3" data-reveal="fade">Nachhaltigkeit · Region &amp; Kreislauf</p>
+        <h2 class="h2 measure mb-3" data-reveal="up">Kurze Wege, bekannte Herkunft, geschlossener Kreislauf.</h2>
+        <div class="manifest__cols" data-reveal="up">
+          <div data-stagger>
+            <h4>Regionale Beschaffung</h4>
+            <p>Wir beziehen Fichte, Tanne und Lärche aus dem Kärntner Nadelwald vor unserer Tür. Bekannte Herkunft statt anonymer Importware.</p>
+          </div>
+          <div data-stagger>
+            <h4>Kreislaufgedanke</h4>
+            <p>Verschnitt und Restholz werden nicht zu Abfall: Daraus entsteht Verpackungsholz und Hackgut — der Stamm wird vollständig genutzt.</p>
+          </div>
+          <div data-stagger>
+            <h4>Kurze Wege</h4>
+            <p>Werk und Wald liegen nah beieinander. Das spart Transport, senkt Emissionen und hält die Wertschöpfung in der Region.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NACHHALTIGKEITS-BAND ===================== -->
+    <section class="band" aria-label="Herkunft und Kreislauf">
+      <div class="band__media" data-par="0.16"><img src="assets/img/forest-2.jpg" alt="Kärntner Nadelwald — Herkunft des Holzes" loading="lazy" decoding="async"></div>
+      <div class="band__scrim"></div>
+      <div class="band__content">
+        <p class="eyebrow mb-3" data-reveal="fade">Vom Stamm bis zum Verpackungsholz</p>
+        <h2 class="band__statement" data-reveal="up">Der ganze Baum wird zur Wertschöpfung.</h2>
+        <p class="lead measure mt-3" data-reveal="up">Was im Einschnitt anfällt, fließt zurück in den Kreislauf: Schnittholz und Leimholz für den Bau, Verschnitt zu Verpackungsholz, Reste zu Energie. Ein Stamm, viele Wege — und kein unnötiger Transport dazwischen.</p>
+        <p class="mt-3" data-reveal="up"><a class="link-arrow" href="sortiment.html">Zum Sortiment <span class="arrow">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- ===================== ZERTIFIKATE / BADGES ===================== -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="marker mb-2" data-reveal="fade"><span>Geprüfte Güte · Normen &amp; Standards</span></div>
+        <h2 class="h2 measure mb-3" data-reveal="up">Nach Norm geprüft, nicht nach Bauchgefühl.</h2>
+        <div class="badges" data-reveal="up">
+          <span data-stagger>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3c2 4 5 5 5 9a5 5 0 0 1-10 0c0-1.6.7-2.8 1.6-4M12 21V9"/></svg>
+            PEFC™-konform
+          </span>
+          <span data-stagger>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            CE-Kennzeichnung
+          </span>
+          <span data-stagger>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Technische Trocknung
+          </span>
+          <span data-stagger>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Festigkeitsklasse C24
+          </span>
+        </div>
+        <p class="lead measure mt-3 ink-soft" data-reveal="up">Festigkeitssortiertes Konstruktionsholz, technisch getrocknet auf definierte Holzfeuchte und nach geltenden Normen gekennzeichnet — dokumentiert und nachvollziehbar für Ihr Bauvorhaben.</p>
+      </div>
+    </section>
+
+    <!-- ===================== SPLIT: TROCKNUNGSTECHNOLOGIE ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div data-reveal="left">
+            <p class="eyebrow mb-3">Technologie · Trocknung</p>
+            <h2 class="h2 mb-3">Technische Trocknung als Qualitätsfundament.</h2>
+            <p class="lead ink-soft" data-reveal="up">In der Trockenkammer wird das Holz schonend auf eine definierte Restfeuchte gebracht. Das Ergebnis ist Ware, die sich im verbauten Zustand kaum noch verzieht und deutlich weniger reißt als luftgetrocknetes Vollholz.</p>
+            <p class="mt-3 ink-soft" data-reveal="up">Gleichmäßige Holzfeuchte bedeutet Maßhaltigkeit, planbare Oberflächen und verlässliche Festigkeitswerte — die Grundlage für Leimholz, BSH und präzise Hobelware.</p>
+            <p class="mt-3" data-reveal="up"><a class="link-arrow" href="sortiment.html?kat=02">Leimholz &amp; BSH ansehen <span class="arrow">→</span></a></p>
+          </div>
+          <div class="split--media" data-reveal="right">
+            <img src="assets/img/stack.jpg" alt="Sauber gestapeltes, technisch getrocknetes Schnittholz im Werk" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta section">
+      <div class="cta__media" data-par="0.1"><img src="assets/img/house-2.jpg" alt="Holzbau mit Konstruktionsholz von MBS Timber" loading="lazy" decoding="async"></div>
+      <div class="cta__scrim"></div>
+      <div class="container">
+        <div class="cta__inner">
+          <div data-reveal="up">
+            <p class="eyebrow mb-3">Geprüfte Güte · ein Ansprechpartner</p>
+            <h2 class="h1">Holz, auf das sich Ihr Bauvorhaben verlassen kann.</h2>
+            <p class="lead measure mt-3 ink-soft">Sortiert, getrocknet, geprüft — und termingerecht geliefert. Bestellen Sie Lagerware oder fordern Sie ein Angebot für Sonderquerschnitte nach Aufmaß an.</p>
+          </div>
+          <div class="btn-row" data-reveal="up" style="justify-content:flex-end">
+            <a class="btn btn-primary" href="sortiment.html">Zum Sortiment</a>
+            <a class="btn btn-ghost" href="kontakt.html">Beratung</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER (identisch alle Seiten) ===================== -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="footer-col footer-brand">
+        <span class="brand__mark serif">MBS Timber</span>
+        <p class="tagline">Mehr als ein Sägewerk.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sortiment</h4>
+        <ul>
+          <li><a href="sortiment.html?kat=01">Schnittholz</a></li>
+          <li><a href="sortiment.html?kat=02">Leimholz / BSH</a></li>
+          <li><a href="sortiment.html?kat=03">Hobelware</a></li>
+          <li><a href="sortiment.html?kat=04">Latten</a></li>
+          <li><a href="sortiment.html?kat=05">Maßanfertigung</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <dl class="footer-contact">
+          <dd>MBS Timber Handels GmbH</dd>
+          <dt>Adresse</dt><dd>Hollersberg 28<br>9334 Guttaring · Kärnten</dd>
+          <dt>Telefon</dt><dd><a href="tel:+43426251255">+43 4262 51 255</a></dd>
+          <dt>E-Mail</dt><dd><a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a></dd>
+          <dt>Öffnungszeiten</dt><dd>Mo–Fr 07:00–15:00</dd>
+        </dl>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>Werk</h4>
+        <p class="ink-soft">Sägewerk und Holzhandel im Herzen Kärntens. Schnittholz, Leimholz und Hobelware für Holzbau, Zimmerei und Fertighausbau — präzise gesägt, termingerecht geliefert.</p>
+        <p class="mt-2"><a class="link-arrow" href="ueber-uns.html">Über uns <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <span>© 2026 MBS Timber Handels GmbH · Mehr als ein Sägewerk</span>
+      <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

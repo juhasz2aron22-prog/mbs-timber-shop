@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MBS Timber Handels GmbH — Več kot le žaga</title>
+  <meta name="description" content="MBS Timber Handels GmbH v kraju Guttaring, Koroška: žagan les, lepljen les/BSH in skobljan les iz srca Koroške — natančno žagano, dostavljeno pravočasno. Naročite po spletu ali povprašajte za izdelavo po meri.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/img-map.js"></script>
+  <script defer src="../assets/products.sl.js"></script>
+  <script defer src="../assets/app.js"></script>
+  <script defer src="../assets/scroll.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER (identisch alle Seiten) ===================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="MBS Timber Handels GmbH — Domača stran">
+        <span class="brand__mark">MBS Timber</span>
+        <span class="brand__sub">Handels GmbH · Guttaring · Koroška</span>
+      </a>
+      <nav class="register-nav" aria-label="Ponudba">
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="ueber-uns.html">O nas</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+43426251255" aria-label="Pokliči: +43 4262 51 255">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          +43 4262 51 255
+        </a>
+        <div class="lang-switch" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+        <a class="cart-btn" href="warenkorb.html" aria-label="Naročilo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h2l1.5 10.5a1.5 1.5 0 0 0 1.5 1.3h7.5a1.5 1.5 0 0 0 1.5-1.2L20 8H7"/><circle cx="9.5" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+          <span class="cart-btn__label">Naročilo</span>
+          <span class="cart-count" id="cart-count" data-empty="true" aria-live="polite">0</span>
+        </a>
+        <button class="nav-toggle" aria-label="Odpri meni" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigacija">
+    <div class="mobile-menu__head">
+      <span class="brand__mark serif">MBS Timber</span>
+      <button class="nav-toggle" data-close-menu aria-label="Zapri meni">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <ol>
+      <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+      <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+      <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+      <li><a href="sortiment.html?kat=04">Letve</a></li>
+      <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+    </ol>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--mobile" aria-label="Sprache / Language"><a data-l="de">DE</a><a data-l="en">EN</a><a data-l="sl">SL</a></div>
+
+      <a href="ueber-uns.html">O nas</a> · <a href="qualitaet.html">Kakovost</a> · <a href="kontakt.html">Kontakt</a><br>
+      <a href="tel:+43426251255">+43 4262 51 255</a> · <a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__poster">
+        <img src="../assets/img/hero.jpg" alt="Iglasti gozd na Koroškem — izvor lesa MBS Timber" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero__video" id="hero-video"><div id="hero-yt"></div></div>
+      <div class="hero__scrim"></div>
+      <div class="hero__inner" style="text-shadow:0 2px 22px rgba(0,0,0,.6)">
+        <h1 class="display hero__title" data-reveal="up" data-reveal-once>Več kot<br>le žaga.</h1>
+        <p class="lead hero__sub" data-reveal="up" data-reveal-once>Žagan les, lepljen les in skobljan les iz srca Koroške — natančno žagano, tehnično sušeno, dostavljeno pravočasno. Konfigurirajte zdaj po meri — 50 % predplačila po spletu, preostanek ob dostavi.</p>
+        <div class="btn-row" data-reveal="up" data-reveal-once>
+          <a class="btn btn-primary" href="sortiment.html">Oglejte si ponudbo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="kontakt.html">Zaprosite za ponudbo</a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><i></i> Drsajte</div>
+    </section>
+
+    <!-- ===================== MANIFEST / INTRO ===================== -->
+    <section class="section light">
+      <div class="container manifest">
+        <div data-reveal="up">
+          <p class="eyebrow mb-3">Filozofija obrata</p>
+          <p class="manifest__lead">Iz regionalnega iglavca pri nas nastane <em>natančna konstrukcija</em> — žagano, sušeno, skobljano. Tega, kar nam ponudi gozd, ne izpustimo, dokler ni dimenzijsko stabilno.</p>
+        </div>
+        <div class="manifest__cols" data-reveal="up">
+          <div data-stagger>
+            <h4>Natančno žagano</h4>
+            <p>Visoko avtomatiziran strojni park za ponovljive prereze in čiste reze — šarža za šaržo.</p>
+          </div>
+          <div data-stagger>
+            <h4>Tehnično sušeno</h4>
+            <p>Večslojno sušen lepljen les poka bistveno manj kot masivni les. Dimenzijska stabilnost, ki jo lahko vgradite.</p>
+          </div>
+          <div data-stagger>
+            <h4>Dostavljeno pravočasno</h4>
+            <p>Zanesljivi dobavni roki za lesogradnjo, tesarstvo in proizvajalce montažnih hiš — z enim kontaktom.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HERKUNFT-BAND ===================== -->
+    <section class="band band--tall" aria-label="Izvor">
+      <div class="band__media" data-par="0.16"><img src="../assets/img/forest.jpg" alt="Smrekov gozd na Koroškem" loading="lazy" decoding="async"></div>
+      <div class="band__scrim"></div>
+      <div class="band__content">
+        <p class="eyebrow mb-3" data-reveal="fade">Izvor · Koroški iglasti gozd</p>
+        <h2 class="band__statement" data-reveal="up">Vsaka deska se začne v gozdu pred našimi vrati.</h2>
+        <p class="lead measure mt-3" data-reveal="up">Smreko, jelko in macesen pridobivamo iz regije. Kratke poti, znan izvor in krogotok od debla do embalažnega lesa — človek in narava v ravnovesju.</p>
+        <p class="mt-3" data-reveal="up"><a class="link-arrow" href="qualitaet.html">Več o kakovosti &amp; trajnosti <span class="arrow">→</span></a></p>
+      </div>
+    </section>
+
+    <!-- ===================== SORTIMENT / KAPITEL ===================== -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="marker mb-2" data-reveal="fade"><span>Naša ponudba</span></div>
+        <h2 class="h2 measure" data-reveal="up">Od žaganega tramu do lepljenega nosilca.</h2>
+      </div>
+    </section>
+    <div class="chapters">
+      <a class="chapter" href="sortiment.html?kat=01">
+        <div class="chapter__media"><img src="../assets/img/logs.jpg" alt="Skladišče žaganega lesa" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Žagan les</span>
+          <h3 class="chapter__title">Tramovi, deske &amp; prizme</h3>
+          <p class="chapter__desc">Žagano iz koroškega iglavca: tramovi, deske, embalažni les in stebri — osnova za gradnjo in embalažo.</p>
+          <div class="chapter__tags"><span>Smreka</span><span>Jelka</span><span>Macesen</span><span>žagano</span></div>
+          <span class="link-arrow">Oglejte si izdelke <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=02">
+        <div class="chapter__media"><img src="../assets/img/beams.jpg" alt="Lameliran les in lepljeni nosilci" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Lepljen les / BSH</span>
+          <h3 class="chapter__title">KVH, BSH &amp; Duo-tramovi</h3>
+          <p class="chapter__desc">Večslojno sušen in lepljen: konstrukcijski masivni les, lameliran les in Duo-/Trio-tramovi — z malo razpok, oblikovno stabilno, veliki razponi.</p>
+          <div class="chapter__tags"><span>tehnično sušeno</span><span>skobljano</span><span>C24</span></div>
+          <span class="link-arrow">Oglejte si izdelke <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=03">
+        <div class="chapter__media"><img src="../assets/img/planks.jpg" alt="Skobljane profilne deske" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Skobljan les</span>
+          <h3 class="chapter__title">Profilne deske &amp; les za savne</h3>
+          <p class="chapter__desc">Lepo skobljano in brušeno: deske z utorom in peresom, profili za savne in gladke robne deske za steno, strop in fasado.</p>
+          <div class="chapter__tags"><span>skobljano</span><span>brušeno</span><span>vidna kakovost</span></div>
+          <span class="link-arrow">Oglejte si izdelke <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=04">
+        <div class="chapter__media"><img src="../assets/img/texture.jpg" alt="Letve in letvice" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Letve</span>
+          <h3 class="chapter__title">Strešne, kontra- &amp; rombne letve</h3>
+          <p class="chapter__desc">Žagano, skobljano ali brušeno — standardizirane strešne letve in profilirane letvice za letvanje in sodobne odprte fasade.</p>
+          <div class="chapter__tags"><span>standardizirano</span><span>sortirano</span><span>fasada</span></div>
+          <span class="link-arrow">Oglejte si izdelke <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="chapter" href="sortiment.html?kat=05">
+        <div class="chapter__media"><img src="../assets/img/carpenter.jpg" alt="Izdelava po meri v delavnici" loading="lazy" decoding="async"></div>
+        <div class="chapter__body" data-reveal="up">
+          <span class="chapter__num">Izdelava po meri</span>
+          <h3 class="chapter__title">Poseben prerez po izmeri</h3>
+          <p class="chapter__desc">Ni v ponudbi? Nadmerne dolžine, posebni prerezi in projektni razrez po vaših načrtih — z osebnim svetovanjem.</p>
+          <div class="chapter__tags"><span>po izmeri</span><span>razrez</span><span>svetovanje</span></div>
+          <span class="link-arrow">Povprašajte za izmero <span class="arrow">→</span></span>
+        </div>
+      </a>
+    </div>
+
+    <!-- ===================== KENNZAHLEN-BAND ===================== -->
+    <section class="band" aria-label="Ključne številke">
+      <div class="band__media" data-par="0.12"><img src="../assets/img/sawmill.jpg" alt="Visoko avtomatiziran strojni park v žagi" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="eyebrow center mb-3" style="justify-content:center" data-reveal="fade">Obrat v številkah</p>
+        <div class="kennzahlen mt-3" data-reveal="up">
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="35" data-count-suffix="">0</span><span class="unit">let +</span></div>
+            <div class="kennzahl__label">Izkušenj z lesom</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="45000">0</span><span class="unit">m³ / leto</span></div>
+            <div class="kennzahl__label">Zmogljivost razreza</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="3">0</span><span class="unit">vrste lesa</span></div>
+            <div class="kennzahl__label">Smreka · Jelka · Macesen</div>
+          </div>
+          <div class="kennzahl">
+            <div class="kennzahl__num tnum"><span data-count="250">0</span><span class="unit">km</span></div>
+            <div class="kennzahl__label">Regionalni radij dostave</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROZESS / STICKY CROSSFADE ===================== -->
+    <section class="process section--flush light" aria-label="Od debla do reza">
+      <div class="container">
+        <div class="process__inner">
+          <div class="process__track">
+            <div class="process__intro" style="padding-top:14vh">
+              <p class="eyebrow mb-3">Proces</p>
+              <h2 class="h2">Od debla<br>do reza.</h2>
+              <p class="lead measure-s mt-2 ink-soft">Štirje koraki od okroglega lesa do dimenzijsko stabilnega blaga — podrsajte skozi naš delovni potek.</p>
+            </div>
+            <article class="process__step is-active">
+              <span class="step-no">Okrogli les</span>
+              <h3>Nabava &amp; sortiranje</h3>
+              <p>Regionalni iglavec prevzamemo, izmerimo in sortiramo po kakovosti in vrsti lesa. Znan izvor, kratke poti.</p>
+            </article>
+            <article class="process__step">
+              <span class="step-no">Razrez</span>
+              <h3>Natančen razrez</h3>
+              <p>Visoko avtomatiziran strojni park reže ponovljive prereze s čistim rezom — vsaka šarža enaka.</p>
+            </article>
+            <article class="process__step">
+              <span class="step-no">Sušenje</span>
+              <h3>Tehnično sušenje</h3>
+              <p>Komorno sušeno na določeno vlažnost lesa. Tako les ostane dimenzijsko stabilen in v vgrajenem stanju poka bistveno manj.</p>
+            </article>
+            <article class="process__step">
+              <span class="step-no">Obdelava</span>
+              <h3>Skobljanje &amp; lepljenje</h3>
+              <p>Skobljano, posneto, lepljeno v KVH, BSH in profilno blago — pripravljeno za lesogradnjo, tesarstvo in gradnjo montažnih hiš.</p>
+            </article>
+            <div style="padding-bottom:14vh"></div>
+          </div>
+          <div class="process__media">
+            <div class="process__layer is-active"><img src="../assets/img/logs-2.jpg" alt="Okrogli les" loading="lazy"><div class="process__cap"><b>01</b> · Okrogli les &amp; sortiranje</div></div>
+            <div class="process__layer"><img src="../assets/img/sawmill-2.jpg" alt="Razrez" loading="lazy"><div class="process__cap"><b>02</b> · Razrez</div></div>
+            <div class="process__layer"><img src="../assets/img/stack.jpg" alt="Sušenje" loading="lazy"><div class="process__cap"><b>03</b> · Tehnično sušenje</div></div>
+            <div class="process__layer"><img src="../assets/img/board.jpg" alt="Obdelava" loading="lazy"><div class="process__cap"><b>04</b> · Skobljanje &amp; lepljenje</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT ===================== -->
+    <section class="band" aria-label="Človek in narava">
+      <div class="band__media" data-par="0.18"><img src="../assets/img/grain.jpg" alt="Tekstura lesa v podrobnosti" loading="lazy" decoding="async"></div>
+      <div class="band__scrim band__scrim--center"></div>
+      <div class="band__content">
+        <p class="statement" data-reveal="mask">„Človek in narava — <em>oboje obdelujemo</em> z enakim spoštovanjem."</p>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta section">
+      <div class="cta__media" data-par="0.1"><img src="../assets/img/house.jpg" alt="Lesogradnja s konstrukcijskim lesom MBS Timber" loading="lazy" decoding="async"></div>
+      <div class="cta__scrim"></div>
+      <div class="container">
+        <div class="cta__inner">
+          <div data-reveal="up">
+            <p class="eyebrow mb-3">Les po meri · 50 % predplačila</p>
+            <h2 class="h1">Konfigurirajte, izračunajte — naročite s 50 % predplačila.</h2>
+            <p class="lead measure mt-3 ink-soft">Sami nastavite vrsto lesa, prerez in dolžino — kalkulator takoj pokaže ceno. Po spletu plačate 50 % predplačila, preostalih 50 % ob dostavi.</p>
+          </div>
+          <div class="btn-row" data-reveal="up" style="justify-content:flex-end">
+            <a class="btn btn-primary" href="sortiment.html">K ponudbi</a>
+            <a class="btn btn-ghost" href="kontakt.html">Svetovanje</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER (identisch alle Seiten) ===================== -->
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="footer-col footer-brand">
+        <span class="brand__mark serif">MBS Timber</span>
+        <p class="tagline">Več kot le žaga.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ponudba</h4>
+        <ul>
+          <li><a href="sortiment.html?kat=01">Žagan les</a></li>
+          <li><a href="sortiment.html?kat=02">Lepljen les / BSH</a></li>
+          <li><a href="sortiment.html?kat=03">Skobljan les</a></li>
+          <li><a href="sortiment.html?kat=04">Letve</a></li>
+          <li><a href="sortiment.html?kat=05">Izdelava po meri</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <dl class="footer-contact">
+          <dd>MBS Timber Handels GmbH</dd>
+          <dt>Naslov</dt><dd>Hollersberg 28<br>9334 Guttaring · Koroška</dd>
+          <dt>Telefon</dt><dd><a href="tel:+43426251255">+43 4262 51 255</a></dd>
+          <dt>E-pošta</dt><dd><a href="mailto:office@mbs-timber.com">office@mbs-timber.com</a></dd>
+          <dt>Delovni čas</dt><dd>Pon–Pet 07:00–15:00</dd>
+        </dl>
+      </div>
+      <div class="footer-col footer-about">
+        <h4>Obrat</h4>
+        <p class="ink-soft">Žaga in trgovina z lesom v srcu Koroške. Žagan les, lepljen les in skobljan les za lesogradnjo, tesarstvo in gradnjo montažnih hiš — natančno žagano, dostavljeno pravočasno.</p>
+        <p class="mt-2"><a class="link-arrow" href="ueber-uns.html">O nas <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <span>© 2026 MBS Timber Handels GmbH · Več kot le žaga</span>
+      <span><a href="impressum.html">Impresum</a><a href="datenschutz.html">Politika zasebnosti</a><a href="agb.html">Splošni pogoji</a></span>
+    </div>
+  </footer>
+
+  <!-- ===================== Hero-Hintergrundvideo (YouTube) ===================== -->
+  <script>
+    (function () {
+      var START = 17, VIDEO_ID = "SXu-oLai9pg";
+      var wrap = document.getElementById("hero-video");
+      if (!wrap || window.matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+
+      function boot() {
+        new YT.Player("hero-yt", {
+          videoId: VIDEO_ID,
+          host: "https://www.youtube-nocookie.com",
+          playerVars: {
+            autoplay: 1, mute: 1, controls: 0, start: START,
+            modestbranding: 1, playsinline: 1, rel: 0, disablekb: 1,
+            fs: 0, iv_load_policy: 3, loop: 0
+          },
+          events: {
+            onReady: function (e) { e.target.mute(); e.target.playVideo(); wrap.classList.add("is-ready"); },
+            onStateChange: function (e) {
+              if (e.data === YT.PlayerState.ENDED) { e.target.seekTo(START, true); e.target.playVideo(); }
+              if (e.data === YT.PlayerState.PLAYING) { wrap.classList.add("is-ready"); }
+            },
+            onError: function () { wrap.classList.remove("is-ready"); } // Poster bleibt sichtbar
+          }
+        });
+      }
+
+      // IFrame-API laden (nur einmal)
+      if (window.YT && window.YT.Player) { boot(); }
+      else {
+        var prev = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = function () { if (typeof prev === "function") prev(); boot(); };
+        var s = document.createElement("script");
+        s.src = "https://www.youtube.com/iframe_api";
+        document.head.appendChild(s);
+      }
+    })();
+  </script>
+
+</body>
+</html>
