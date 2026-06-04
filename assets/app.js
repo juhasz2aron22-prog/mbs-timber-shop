@@ -216,7 +216,13 @@
     if (last === "" || last === "en" || last === "sl") file = "index.html";
     else file = (last.indexOf(".") > -1) ? last : last + ".html";
     var L = lang();
-    var map = { de: "/" + file, en: "/en/" + file, sl: "/sl/" + file };
+    // relative Pfade — funktioniert auch unter Unterpfad (GitHub Pages /repo/)
+    function rel(target) {
+      if (target === L) return file;
+      if (L === "de") return (target === "de" ? "" : target + "/") + file;   // Root -> Unterordner
+      return (target === "de") ? ("../" + file) : ("../" + target + "/" + file); // en|sl -> Ziel
+    }
+    var map = { de: rel("de"), en: rel("en"), sl: rel("sl") };
     boxes.forEach(function (box) {
       box.querySelectorAll("a").forEach(function (a) {
         var l = a.getAttribute("data-l");
