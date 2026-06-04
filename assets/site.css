@@ -635,3 +635,5 @@ input,textarea,select{font:inherit;color:inherit}
 .lang-switch--mobile{margin-bottom:1.1rem}
 .lang-switch--mobile a{border:1px solid var(--line);font-size:.85rem;padding:.4em .8em;color:var(--ink-soft)}
 .lang-switch--mobile a[aria-current="true"]{border-color:var(--accent);color:var(--accent-bright)}
+/* ---- Echte Karten-Einbettung (Kontakt) ---- */
+.mapfigure .map-embed{display:block;width:100%;height:clamp(320px,44vh,460px);border:0;filter:saturate(.9) brightness(.96)}
