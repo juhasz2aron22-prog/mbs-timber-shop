@@ -637,3 +637,10 @@ input,textarea,select{font:inherit;color:inherit}
 .lang-switch--mobile a[aria-current="true"]{border-color:var(--accent);color:var(--accent-bright)}
 /* ---- Echte Karten-Einbettung (Kontakt) ---- */
 .mapfigure .map-embed{display:block;width:100%;height:clamp(320px,44vh,460px);border:0;filter:saturate(.9) brightness(.96)}
+/* ---- Wortmarke MBS]TIMBER ---- */
+.brand__mark{display:inline-flex;align-items:center;letter-spacing:0}
+.lg-mbs,.lg-br,.lg-tm{font-family:var(--sans);line-height:1}
+.lg-mbs{font-weight:700;letter-spacing:-.02em}
+.lg-br{font-weight:700;font-size:1.18em;color:#8FAE3C;margin:0 .2em 0 -.02em}
+.lg-tm{font-weight:500;font-size:.6em;letter-spacing:.34em;text-transform:uppercase;color:var(--ink-soft)}
+.footer-brand .lg-tm{color:var(--ink-soft)}
